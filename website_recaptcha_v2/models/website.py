@@ -38,7 +38,7 @@ class Website(models.Model):
         }
         return mapping.get(
             errorcode,
-            _(f"Unknown reCAPTCHA error (error code: {errorcode})."),
+            _("Unknown reCAPTCHA error (error code: %s).", errorcode),
         )
 
     def is_recaptcha_v2_valid(self, form_values):
