@@ -5,7 +5,6 @@ SPDX-FileCopyrightText: 2022 Coop IT Easy SC
 SPDX-License-Identifier: AGPL-3.0-or-later
 -->
 <odoo>
-
     <record id="website.default_website" model="website">
         <field name="recaptcha_v2_enabled">True</field>
         <!--
@@ -18,5 +17,4 @@ SPDX-License-Identifier: AGPL-3.0-or-later
             name="recaptcha_v2_secret_key"
         >6LeIxAcTAAAAAGG-vFI1TnRWxMZNFuojJ4WifJWe</field>
     </record>
-
 </odoo>

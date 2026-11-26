@@ -8,7 +8,6 @@ SPDX-FileCopyrightText: 2019 Coop IT Easy SC
 SPDX-License-Identifier: AGPL-3.0-or-later
 -->
 <odoo>
-
     <template id="recaptcha_widget" name="reCAPTCHA widget">
         <t t-if="website.recaptcha_v2_enabled">
             <div
@@ -18,5 +17,4 @@ SPDX-License-Identifier: AGPL-3.0-or-later
             <script src="https://www.recaptcha.net/recaptcha/api.js" async="true" />
         </t>
     </template>
-
 </odoo>
