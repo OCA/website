@@ -8,7 +8,7 @@
 
 import requests
 
-from odoo import _, api, fields, models
+from odoo import api, fields, models
 
 RECAPTCHA_API_URL = "https://www.recaptcha.net/recaptcha/api/siteverify"
 RECAPTCHA_API_TIMEOUT = 30
@@ -24,21 +24,23 @@ class Website(models.Model):
     @api.model
     def _get_error_message(self, errorcode=None):
         mapping = {
-            "missing-input-secret": _("The secret parameter is missing."),
-            "invalid-input-secret": _("The secret parameter is invalid or malformed."),
-            "missing-input-response": _("The response parameter is missing."),
-            "invalid-input-response": _(
+            "missing-input-secret": self.env._("The secret parameter is missing."),
+            "invalid-input-secret": self.env._(
+                "The secret parameter is invalid or malformed."
+            ),
+            "missing-input-response": self.env._("The response parameter is missing."),
+            "invalid-input-response": self.env._(
                 "The response parameter is invalid or malformed."
             ),
-            "bad-request": _("The request is invalid or malformed."),
-            "timeout-or-duplicate": _(
+            "bad-request": self.env._("The request is invalid or malformed."),
+            "timeout-or-duplicate": self.env._(
                 "The response is no longer valid: either is too old or has "
                 "been used previously."
             ),
         }
         return mapping.get(
             errorcode,
-            _("Unknown reCAPTCHA error (error code: %s).", errorcode),
+            self.env._("Unknown reCAPTCHA error (error code: %s).", errorcode),
         )
 
     def is_recaptcha_v2_valid(self, form_values):
@@ -58,7 +60,7 @@ class Website(models.Model):
             return (True, "")
         response = form_values.get("g-recaptcha-response")
         if not response:
-            return (False, _("No response given."))
+            return (False, self.env._("No response given."))
         get_res = {"secret": self.recaptcha_v2_secret_key, "response": response}
         res = requests.post(
             RECAPTCHA_API_URL, data=get_res, timeout=RECAPTCHA_API_TIMEOUT
@@ -69,5 +71,5 @@ class Website(models.Model):
         if error_msg:
             return (False, error_msg)
         if not res.get("success"):
-            return (False, _("The challenge was not successfully completed."))
+            return (False, self.env._("The challenge was not successfully completed."))
         return (True, "")
