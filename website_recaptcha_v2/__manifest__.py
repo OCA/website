@@ -11,8 +11,7 @@
     "category": "Website",
     "depends": ["website"],
     "author": (
-        "Elico Corp, Tech Receptives, Coop IT Easy SC, "
-        "Odoo Community Association (OCA)"
+        "Elico Corp, Tech Receptives, Coop IT Easy SC, Odoo Community Association (OCA)"
     ),
     "license": "AGPL-3",
     "website": "https://github.com/OCA/website",
