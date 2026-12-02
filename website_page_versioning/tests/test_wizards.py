@@ -77,7 +77,7 @@ class TestVersionCreateWizard(TransactionCase):
 
     def test_action_create_page_without_page_raises(self):
         """A page-targeted wizard without page raises UserError."""
-        wizard = self.env["website.page.version.create.wizard"].create(
+        wizard = self.env["website.page.version.create.wizard"].new(
             {"page_id": False, "name": "No page"}
         )
         with self.assertRaises(UserError):

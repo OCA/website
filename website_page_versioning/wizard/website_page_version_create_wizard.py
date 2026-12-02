@@ -1,6 +1,7 @@
 # License AGPL-3.0 or later (https://www.gnu.org/licenses/agpl).
 
 from odoo import fields, models
+from odoo.exceptions import UserError
 
 
 class WebsitePageVersionCreateWizard(models.TransientModel):
@@ -24,6 +25,8 @@ class WebsitePageVersionCreateWizard(models.TransientModel):
     def action_create(self):
         """Create the version and open it in form view."""
         self.ensure_one()
+        if not self.page_id:
+            raise UserError(self.env._("Choose a website page first."))
         version_model = self.env["website.page.version"]
         if self.source_version_id:
             new_version = self.source_version_id.copy()
