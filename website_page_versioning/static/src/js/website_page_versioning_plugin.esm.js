@@ -193,7 +193,7 @@ export class WebsitePageVersioningPlugin extends Plugin {
 
     /**
      * Navigate the builder to another version of the same page.
-     * @param {number} versionId
+     * @param {Number} versionId
      */
     switchVersion(versionId) {
         if (!versionId || versionId === this.draftVersionId) {

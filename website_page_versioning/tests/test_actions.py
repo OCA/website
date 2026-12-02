@@ -753,9 +753,7 @@ class TestScheduleActions(TransactionCase):
             "Schedule Actions Page",
             "/website_page_versioning_schedule_actions",
         )
-        cls.enterClassContext(
-            patch.object(website_page_schedule._logger, "exception")
-        )
+        cls.enterClassContext(patch.object(website_page_schedule._logger, "exception"))
 
     def _schedule(self, name, date_start, date_end=False, priority=10, version=None):
         version = version or self.env["website.page.version"].capture_snapshot(

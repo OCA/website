@@ -34,7 +34,7 @@ function steps() {
         },
         ...clickOnSave(),
     ];
-    // clickOnSave() adds the internal noPrepend marker; the tour schema
+    // ClickOnSave() adds the internal noPrepend marker; the tour schema
     // rejects it when the tour is registered directly.
     return tourSteps.map((step) => {
         delete step.noPrepend;
