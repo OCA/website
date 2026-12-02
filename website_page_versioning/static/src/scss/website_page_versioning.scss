@@ -1,0 +1,123 @@
+// website_page_versioning: visuals for the website frontend
+// (preview ribbon and draft-vs-published comparison view).
+
+.o_website_page_versioning_preview_ribbon {
+    background: linear-gradient(
+        90deg,
+        rgba(113, 75, 103, 0.95),
+        rgba(138, 109, 143, 0.95)
+    ) !important;
+    color: #fff !important;
+    font-size: 0.85rem;
+    padding: 0.5rem 1rem !important;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+
+    a,
+    .alert-link {
+        color: #fff !important;
+        font-weight: 600;
+        text-decoration: underline;
+    }
+}
+
+body.o_wpv_compare_body {
+    overflow: hidden;
+}
+
+.o_wpv_compare_page {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    height: 100dvh;
+    overflow: hidden;
+
+    .o_wpv_toolbar {
+        flex: 0 0 auto;
+        z-index: 10;
+        display: flex;
+        align-items: center;
+        gap: 1.25rem;
+        flex-wrap: wrap;
+        padding: 0.6rem 1rem;
+        border-bottom: 1px solid #eaeaea;
+        border-radius: 0 0 12px 12px;
+        background: rgba(255, 255, 255, 0.96);
+        box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+
+        h4 {
+            margin: 0;
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: #2b2b2b;
+        }
+
+        .o_wpv_checkbox_label {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.35rem;
+            margin: 0;
+            font-size: 0.85rem;
+            font-weight: 500;
+            color: #555;
+        }
+    }
+
+    .o_wpv_diff_box {
+        flex: 0 0 auto;
+        max-height: 40vh;
+        overflow: auto;
+        margin: 0.5rem 0 0;
+        padding: 1rem;
+        background: #212529;
+        color: #f8f9fa;
+        font-size: 0.8rem;
+    }
+
+    .o_wpv_frames {
+        display: flex;
+        align-items: stretch;
+        width: 100%;
+        flex: 1 1 auto;
+        min-height: 0;
+        margin-top: 0.5rem;
+    }
+
+    .o_wpv_frame_wrap {
+        display: flex;
+        flex-direction: column;
+        gap: 0.35rem;
+        flex: 1 1 0;
+        min-width: 0;
+        min-height: 0;
+
+        .o_wpv_frame_label {
+            flex: 0 0 auto;
+            padding: 0.4rem 0.75rem;
+            border-radius: 8px 8px 0 0;
+            background: #f8f9fa;
+            text-align: center;
+            font-size: 0.72rem;
+            font-weight: 700;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            color: #888;
+        }
+
+        .o_wpv_frame_label-draft {
+            color: #714b67;
+        }
+
+        .o_wpv_frame_label-published {
+            color: #0f5132;
+        }
+    }
+
+    .o_wpv_frames iframe {
+        flex: 1 1 auto;
+        width: 100%;
+        min-height: 0;
+        border: 1px solid #e5e5e5 !important;
+        border-radius: 0 0 10px 10px !important;
+        box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+    }
+}
