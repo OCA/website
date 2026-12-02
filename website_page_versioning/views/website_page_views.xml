@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<odoo>
+    <!-- Inherits website.website_pages_form_view (verified xmlid in
+         odoo/odoo 19.0 addons/website/views/website_pages_views.xml).
+         The core form has no button box, so one is added for the
+         smart-button. -->
+    <record id="website_page_view_form_inherit_versioning" model="ir.ui.view">
+        <field name="name">website.page.form.inherit.versioning</field>
+        <field name="model">website.page</field>
+        <field name="inherit_id" ref="website.website_pages_form_view" />
+        <field name="arch" type="xml">
+            <xpath expr="//form/sheet" position="before">
+                <div class="oe_button_box" name="button_box">
+                    <button
+                        name="action_view_versions"
+                        type="object"
+                        class="oe_stat_button"
+                        icon="fa-history"
+                    >
+                        <field
+                            name="version_count"
+                            widget="statinfo"
+                            string="Versions"
+                        />
+                    </button>
+                    <button
+                        name="%(action_website_page_version_create_wizard)d"
+                        type="action"
+                        class="oe_stat_button"
+                        icon="fa-plus"
+                        context="{'default_page_id': id}"
+                    >
+                        <div class="o_stat_info">
+                            <span class="o_stat_text">New Version</span>
+                        </div>
+                    </button>
+                </div>
+            </xpath>
+        </field>
+    </record>
+
+    <!-- Inherits website.website_pages_tree_view to add a versions counter
+         and a quick action to open the versions list. -->
+    <record id="website_page_view_tree_inherit_versioning" model="ir.ui.view">
+        <field name="name">website.page.list.inherit.versioning</field>
+        <field name="model">website.page</field>
+        <field name="inherit_id" ref="website.website_pages_tree_view" />
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='website_indexed']" position="after">
+                <field name="version_count" optional="show" string="Versions" />
+            </xpath>
+            <xpath expr="//button[@name='action_page_debug_view']" position="before">
+                <button
+                    name="action_view_versions"
+                    type="object"
+                    title="Versions"
+                    icon="fa-history"
+                />
+            </xpath>
+        </field>
+    </record>
+</odoo>

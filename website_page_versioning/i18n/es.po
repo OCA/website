@@ -1,0 +1,1148 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: website_page_versioning 19.0.1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-02 11:27+0000\n"
+"PO-Revision-Date: 2026-12-02 12:40+0000\n"
+"Last-Translator: Domatix\n"
+"Language-Team: Spanish\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. module: website_page_versioning
+#. odoo-python
+#: code:addons/website_page_versioning/models/website_page_version.py:0
+msgid "%(name)s - Backup %(date)s"
+msgstr "%(name)s - Copia de seguridad %(date)s"
+
+#. module: website_page_versioning
+#. odoo-python
+#: code:addons/website_page_versioning/models/website_page_version.py:0
+msgid "%s (copy)"
+msgstr "%s (copia)"
+
+#. module: website_page_versioning
+#: model_terms:ir.ui.view,arch_db:website_page_versioning.website_page_version_view_form
+msgid "/published-page"
+msgstr "/pagina-publicada"
+
+#. module: website_page_versioning
+#: model_terms:ir.ui.view,arch_db:website_page_versioning.compare_view
+msgid "<i class=\"fa fa-arrow-left me-1\" role=\"img\"/>Back to editing"
+msgstr "<i class=\"fa fa-arrow-left me-1\" role=\"img\"/>Volver a editar"
+
+#. module: website_page_versioning
+#: model_terms:ir.ui.view,arch_db:website_page_versioning.compare_view
+msgid "<i class=\"fa fa-code me-1\" role=\"img\"/>Technical diff"
+msgstr "<i class=\"fa fa-code me-1\" role=\"img\"/>Diff técnico"
+
+#. module: website_page_versioning
+#: model_terms:ir.ui.view,arch_db:website_page_versioning.compare_view
+msgid "<i class=\"fa fa-code-fork me-1\" role=\"img\" title=\"Version\"/>"
+msgstr "<i class=\"fa fa-code-fork me-1\" role=\"img\" title=\"Versión\"/>"
+
+#. module: website_page_versioning
+#: model_terms:ir.ui.view,arch_db:website_page_versioning.compare_view
+msgid ""
+"<i class=\"fa fa-code-fork me-1\" role=\"img\"/>\n"
+"                        Compare:"
+msgstr ""
+"<i class=\"fa fa-code-fork me-1\" role=\"img\"/>\n"
+"                        Comparar:"
+
+#. module: website_page_versioning
+#: model_terms:ir.ui.view,arch_db:website_page_versioning.layout_preview_ribbon
+msgid ""
+"<i class=\"fa fa-eye me-1\" role=\"img\"/>\n"
+"                    Previewing version:"
+msgstr ""
+"<i class=\"fa fa-eye me-1\" role=\"img\"/>\n"
+"                    Vista previa de la versión:"
+
+#. module: website_page_versioning
+#: model_terms:ir.ui.view,arch_db:website_page_versioning.website_page_version_view_kanban
+msgid "<i class=\"fa fa-file-text-o me-1\" role=\"img\" title=\"Page\"/>"
+msgstr "<i class=\"fa fa-file-text-o me-1\" role=\"img\" title=\"Página\"/>"
+
+#. module: website_page_versioning
+#: model_terms:ir.ui.view,arch_db:website_page_versioning.compare_view
+msgid "<i class=\"fa fa-globe me-1\" role=\"img\"/>Published"
+msgstr "<i class=\"fa fa-globe me-1\" role=\"img\"/>Publicada"
+
+#. module: website_page_versioning
+#: model_terms:ir.ui.view,arch_db:website_page_versioning.layout_preview_ribbon
+msgid "<span class=\"badge rounded-pill text-bg-light ms-2\">Published</span>"
+msgstr "<span class=\"badge rounded-pill text-bg-light ms-2\">Publicada</span>"
+
+#. module: website_page_versioning
+#: model_terms:ir.ui.view,arch_db:website_page_versioning.website_page_view_form_inherit_versioning
+msgid "<span class=\"o_stat_text\">New Version</span>"
+msgstr "<span class=\"o_stat_text\">Nueva versión</span>"
+
+#. module: website_page_versioning
+#. odoo-python
+#: code:addons/website_page_versioning/models/website_page_version.py:0
+msgid "A page version must reference a website page."
+msgstr "Una versión de página debe referenciar una página web."
+
+#. module: website_page_versioning
+#. odoo-python
+#: code:addons/website_page_versioning/models/website_page_version.py:0
+msgid ""
+"A published version cannot be archived. Activate another version first."
+msgstr ""
+"Una versión publicada no se puede archivar. Active primero otra versión."
+
+#. module: website_page_versioning
+#. odoo-python
+#: code:addons/website_page_versioning/models/website_page_version.py:0
+msgid ""
+"A version with scheduled or active campaigns cannot be archived. Cancel the "
+"campaigns first."
+msgstr ""
+"No se puede archivar una versión con campañas programadas o activas. Cancele"
+" primero las campañas."
+
+#. module: website_page_versioning
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_schedule_log__action
+msgid "Action"
+msgstr "Acción"
+
+#. module: website_page_versioning
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_schedule__message_needaction
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_version__message_needaction
+msgid "Action Needed"
+msgstr "Acción necesaria"
+
+#. module: website_page_versioning
+#: model:ir.model.fields,help:website_page_versioning.field_website_page_schedule__end_behavior
+msgid "Action performed when the campaign reaches date_end."
+msgstr "Acción que se realiza cuando la campaña alcanza la fecha de fin."
+
+#. module: website_page_versioning
+#: model_terms:ir.ui.view,arch_db:website_page_versioning.website_page_version_view_form
+msgid "Activate"
+msgstr "Activar"
+
+#. module: website_page_versioning
+#: model:ir.model.fields.selection,name:website_page_versioning.selection__website_page_schedule_log__action__activate
+msgid "Activation"
+msgstr "Activación"
+
+#. module: website_page_versioning
+#: model:ir.model.fields.selection,name:website_page_versioning.selection__website_page_schedule__state__active
+#: model_terms:ir.ui.view,arch_db:website_page_versioning.website_page_schedule_view_search
+msgid "Active"
+msgstr "Activo"
+
+#. module: website_page_versioning
+#. odoo-python
+#: code:addons/website_page_versioning/tests/test_actions.py:0
+msgid "Another failure"
+msgstr "Otro fallo"
+
+#. module: website_page_versioning
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_version__arch_db_snapshot
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_version_structure__arch_db_snapshot
+msgid "Arch Db Snapshot"
+msgstr "Instantánea arch_db"
+
+#. module: website_page_versioning
+#: model_terms:ir.ui.view,arch_db:website_page_versioning.website_page_version_view_form
+msgid "Archive"
+msgstr "Archivar"
+
+#. module: website_page_versioning
+#. odoo-javascript
+#: code:addons/website_page_versioning/static/src/js/draft_banner.js:0
+#: model:ir.model.fields.selection,name:website_page_versioning.selection__website_page_version__state__archived
+#: model_terms:ir.ui.view,arch_db:website_page_versioning.website_page_version_view_search
+msgid "Archived"
+msgstr "Archivado"
+
+#. module: website_page_versioning
+#. odoo-python
+#: code:addons/website_page_versioning/models/website_page_version.py:0
+msgid "Archived versions cannot be activated."
+msgstr "Las versiones archivadas no se pueden activar."
+
+#. module: website_page_versioning
+#. odoo-python
+#: code:addons/website_page_versioning/models/website_page_version.py:0
+msgid ""
+"Archived versions cannot be edited. Set the version to draft or duplicate it"
+" first."
+msgstr ""
+"Las versiones archivadas no se pueden editar. Vuelva a borrador o duplique "
+"la versión primero."
+
+#. module: website_page_versioning
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_schedule__message_attachment_count
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_version__message_attachment_count
+msgid "Attachment Count"
+msgstr "Número de adjuntos"
+
+#. module: website_page_versioning
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_version__author_id
+msgid "Author"
+msgstr "Autor"
+
+#. module: website_page_versioning
+#: model_terms:ir.ui.view,arch_db:website_page_versioning.website_page_version_view_search
+msgid "Automatic backups"
+msgstr "Copias de seguridad automáticas"
+
+#. module: website_page_versioning
+#: model:ir.model.fields,help:website_page_versioning.field_website_page_version__is_backup
+msgid ""
+"Automatic rollback snapshot captured before activating a version or a "
+"campaign. Kept for traceability, not meant to be activated by hand."
+msgstr ""
+"Instantánea automática de reversión capturada antes de activar una versión o"
+" una campaña. Se conserva para trazabilidad y no está pensada para activarla"
+" a mano."
+
+#. module: website_page_versioning
+#: model:ir.model.fields,help:website_page_versioning.field_website_page_schedule__previous_version_id
+msgid ""
+"Automatic snapshot of the content replaced at activation, used for rollback "
+"when the campaign ends."
+msgstr ""
+"Instantánea automática del contenido sustituido al activar, usada para "
+"revertir cuando termina la campaña."
+
+#. module: website_page_versioning
+#. odoo-python
+#: code:addons/website_page_versioning/models/website_page_schedule.py:0
+msgid "Campaign window ended before activation."
+msgstr "El periodo de la campaña terminó antes de la activación."
+
+#. module: website_page_versioning
+#: model:ir.actions.act_window,name:website_page_versioning.action_website_page_schedule
+#: model:ir.ui.menu,name:website_page_versioning.menu_website_page_schedule
+msgid "Campaigns"
+msgstr "Campañas"
+
+#. module: website_page_versioning
+#. odoo-python
+#: code:addons/website_page_versioning/models/website_page_schedule.py:0
+msgid "Campaigns for the same page cannot overlap."
+msgstr "Las campañas de la misma página no pueden solaparse."
+
+#. module: website_page_versioning
+#: model_terms:ir.ui.view,arch_db:website_page_versioning.website_page_schedule_view_form
+#: model_terms:ir.ui.view,arch_db:website_page_versioning.website_page_version_create_wizard_view_form
+msgid "Cancel"
+msgstr "Cancelar"
+
+#. module: website_page_versioning
+#: model:ir.model.fields.selection,name:website_page_versioning.selection__website_page_schedule__state__cancelled
+msgid "Cancelled"
+msgstr "Cancelado"
+
+#. module: website_page_versioning
+#. odoo-python
+#: code:addons/website_page_versioning/models/website_page_version.py:0
+msgid ""
+"Cannot activate a version with an empty snapshot. Capture the snapshot "
+"first."
+msgstr ""
+"No se puede activar una versión con una instantánea vacía. Capture primero "
+"la instantánea."
+
+#. module: website_page_versioning
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_version__capture_date
+msgid "Capture Date"
+msgstr "Fecha de captura"
+
+#. module: website_page_versioning
+#: model_terms:ir.ui.view,arch_db:website_page_versioning.website_page_version_view_form
+msgid "Capture Snapshot"
+msgstr "Capturar instantánea"
+
+#. module: website_page_versioning
+#: model_terms:ir.actions.act_window,help:website_page_versioning.action_website_page_version
+msgid "Capture a version of a page to freeze its content."
+msgstr "Capture una versión de una página para congelar su contenido."
+
+#. module: website_page_versioning
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_version__company_id
+msgid "Company"
+msgstr "Compañía"
+
+#. module: website_page_versioning
+#. odoo-javascript
+#: code:addons/website_page_versioning/static/src/xml/draft_banner.xml:0
+#: model_terms:ir.ui.view,arch_db:website_page_versioning.website_page_version_view_form
+msgid "Compare with published"
+msgstr "Comparar con la publicada"
+
+#. module: website_page_versioning
+#: model_terms:ir.ui.view,arch_db:website_page_versioning.website_page_version_create_wizard_view_form
+msgid "Content"
+msgstr "Contenido"
+
+#. module: website_page_versioning
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_version__source_version_id
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_version_create_wizard__source_version_id
+msgid "Copy from"
+msgstr "Copiar de"
+
+#. module: website_page_versioning
+#. odoo-javascript
+#: code:addons/website_page_versioning/static/src/js/website_page_versioning_plugin.js:0
+msgid "Could not identify the page."
+msgstr "No se pudo identificar la página."
+
+#. module: website_page_versioning
+#. odoo-python
+#: code:addons/website_page_versioning/models/website_page_schedule.py:0
+#: code:addons/website_page_versioning/tests/test_actions.py:0
+msgid "Could not record the campaign event. See server log."
+msgstr ""
+"No se ha podido registrar el evento de la campaña. Consulta el registro del "
+"servidor."
+
+#. module: website_page_versioning
+#: model_terms:ir.ui.view,arch_db:website_page_versioning.website_page_version_create_wizard_view_form
+msgid "Create"
+msgstr "Crear"
+
+#. module: website_page_versioning
+#: model:ir.model,name:website_page_versioning.model_website_page_version_create_wizard
+msgid "Create Page Version Wizard"
+msgstr "Asistente de creación de versión de página"
+
+#. module: website_page_versioning
+#: model:ir.actions.act_window,name:website_page_versioning.action_website_page_version_create_wizard
+#: model:ir.ui.menu,name:website_page_versioning.menu_website_page_version_create_wizard
+#: model_terms:ir.ui.view,arch_db:website_page_versioning.website_page_version_create_wizard_view_form
+msgid "Create Version"
+msgstr "Crear versión"
+
+#. module: website_page_versioning
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_schedule__create_uid
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_schedule_log__create_uid
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_version__create_uid
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_version_create_wizard__create_uid
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_version_structure__create_uid
+msgid "Created by"
+msgstr "Creado por"
+
+#. module: website_page_versioning
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_schedule__create_date
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_schedule_log__create_date
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_version__create_date
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_version_create_wizard__create_date
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_version_structure__create_date
+msgid "Created on"
+msgstr "Creado el"
+
+#. module: website_page_versioning
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_schedule_log__date
+msgid "Date"
+msgstr "Fecha"
+
+#. module: website_page_versioning
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_schedule__date_end
+msgid "Date End"
+msgstr "Fecha fin"
+
+#. module: website_page_versioning
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_schedule__date_start
+msgid "Date Start"
+msgstr "Fecha inicio"
+
+#. module: website_page_versioning
+#: model:ir.model.fields,field_description:website_page_versioning.field_ir_ui_view__display_name
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page__display_name
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_schedule__display_name
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_schedule_log__display_name
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_version__display_name
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_version_create_wizard__display_name
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_version_structure__display_name
+msgid "Display Name"
+msgstr "Nombre mostrado"
+
+#. module: website_page_versioning
+#: model:ir.model.fields.selection,name:website_page_versioning.selection__website_page_schedule__state__done
+#: model_terms:ir.ui.view,arch_db:website_page_versioning.website_page_schedule_view_search
+msgid "Done"
+msgstr "Hecho"
+
+#. module: website_page_versioning
+#. odoo-javascript
+#: code:addons/website_page_versioning/static/src/js/draft_banner.js:0
+#: model:ir.model.fields.selection,name:website_page_versioning.selection__website_page_schedule__state__draft
+#: model:ir.model.fields.selection,name:website_page_versioning.selection__website_page_version__state__draft
+#: model_terms:ir.ui.view,arch_db:website_page_versioning.website_page_version_view_search
+msgid "Draft"
+msgstr "Borrador"
+
+#. module: website_page_versioning
+#: model_terms:ir.ui.view,arch_db:website_page_versioning.website_page_version_view_form
+msgid "Edit in builder"
+msgstr "Editar en el constructor"
+
+#. module: website_page_versioning
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_schedule__end_behavior
+msgid "End Behavior"
+msgstr "Comportamiento al finalizar"
+
+#. module: website_page_versioning
+#: model:ir.model.fields.selection,name:website_page_versioning.selection__website_page_schedule_log__action__error
+msgid "Error"
+msgstr "Error"
+
+#. module: website_page_versioning
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_schedule__log_ids
+#: model_terms:ir.ui.view,arch_db:website_page_versioning.website_page_schedule_view_form
+msgid "Execution Log"
+msgstr "Registro de ejecución"
+
+#. module: website_page_versioning
+#. odoo-javascript
+#: code:addons/website_page_versioning/static/src/js/website_page_versioning_plugin.js:0
+msgid "Failed to activate version."
+msgstr "No se pudo activar la versión."
+
+#. module: website_page_versioning
+#. odoo-javascript
+#: code:addons/website_page_versioning/static/src/js/website_page_versioning_plugin.js:0
+msgid "Failed to create version."
+msgstr "No se pudo crear la versión."
+
+#. module: website_page_versioning
+#. odoo-python
+#: code:addons/website_page_versioning/tests/test_actions.py:0
+msgid "First failure"
+msgstr "Primer fallo"
+
+#. module: website_page_versioning
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_schedule__message_follower_ids
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_version__message_follower_ids
+msgid "Followers"
+msgstr "Seguidores"
+
+#. module: website_page_versioning
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_schedule__message_partner_ids
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_version__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "Seguidores (contactos)"
+
+#. module: website_page_versioning
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_schedule__has_message
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_version__has_message
+msgid "Has Message"
+msgstr "Tiene mensajes"
+
+#. module: website_page_versioning
+#: model_terms:ir.ui.view,arch_db:website_page_versioning.compare_view
+msgid "Highlight differences"
+msgstr "Resaltar diferencias"
+
+#. module: website_page_versioning
+#: model:ir.model.fields,field_description:website_page_versioning.field_ir_ui_view__id
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page__id
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_schedule__id
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_schedule_log__id
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_version__id
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_version_create_wizard__id
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_version_structure__id
+msgid "ID"
+msgstr "ID"
+
+#. module: website_page_versioning
+#: model:ir.model.fields,help:website_page_versioning.field_website_page_schedule__message_needaction
+#: model:ir.model.fields,help:website_page_versioning.field_website_page_version__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr "Si está marcada, hay mensajes nuevos que requieren su atención."
+
+#. module: website_page_versioning
+#: model:ir.model.fields,help:website_page_versioning.field_website_page_schedule__message_has_error
+#: model:ir.model.fields,help:website_page_versioning.field_website_page_schedule__message_has_sms_error
+#: model:ir.model.fields,help:website_page_versioning.field_website_page_version__message_has_error
+#: model:ir.model.fields,help:website_page_versioning.field_website_page_version__message_has_sms_error
+msgid "If checked, some messages have a delivery error."
+msgstr "Si está marcada, algunos mensajes tienen un error de envío."
+
+#. module: website_page_versioning
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_version__is_backup
+msgid "Is Backup"
+msgstr "Es copia de seguridad"
+
+#. module: website_page_versioning
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_schedule__message_is_follower
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_version__message_is_follower
+msgid "Is Follower"
+msgstr "Es seguidor"
+
+#. module: website_page_versioning
+#: model:ir.model.fields.selection,name:website_page_versioning.selection__website_page_schedule__end_behavior__keep
+msgid "Keep activated version"
+msgstr "Mantener la versión activada"
+
+#. module: website_page_versioning
+#: model:ir.model.fields.selection,name:website_page_versioning.selection__website_page_schedule_log__action__keep
+msgid "Kept activated version"
+msgstr "Se mantuvo la versión activada."
+
+#. module: website_page_versioning
+#. odoo-python
+#: code:addons/website_page_versioning/models/website_page_schedule.py:0
+msgid "Kept the activated version."
+msgstr "Se mantiene la versión activada."
+
+#. module: website_page_versioning
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_schedule__write_uid
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_schedule_log__write_uid
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_version__write_uid
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_version_create_wizard__write_uid
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_version_structure__write_uid
+msgid "Last Updated by"
+msgstr "Última actualización por"
+
+#. module: website_page_versioning
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_schedule__write_date
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_schedule_log__write_date
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_version__write_date
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_version_create_wizard__write_date
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_version_structure__write_date
+msgid "Last Updated on"
+msgstr "Última actualización el"
+
+#. module: website_page_versioning
+#: model_terms:ir.ui.view,arch_db:website_page_versioning.website_page_version_create_wizard_view_form
+msgid "Leave empty to capture the current content"
+msgstr "Dejar vacío para capturar el contenido actual"
+
+#. module: website_page_versioning
+#: model:ir.model.fields,help:website_page_versioning.field_website_page_version_create_wizard__source_version_id
+msgid "Leave empty to capture the current content."
+msgstr "Déjelo vacío para capturar el contenido actual."
+
+#. module: website_page_versioning
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_schedule_log__message
+msgid "Message"
+msgstr "Mensaje"
+
+#. module: website_page_versioning
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_schedule__message_has_error
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_version__message_has_error
+msgid "Message Delivery error"
+msgstr "Error de envío de mensaje"
+
+#. module: website_page_versioning
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_schedule__message_ids
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_version__message_ids
+msgid "Messages"
+msgstr "Mensajes"
+
+#. module: website_page_versioning
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_schedule__name
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_version__name
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_version_create_wizard__name
+msgid "Name"
+msgstr "Nombre"
+
+#. module: website_page_versioning
+#. odoo-python
+#: code:addons/website_page_versioning/models/website_page_version.py:0
+msgid "No page found for the given views."
+msgstr "No se encontró ninguna página para las vistas indicadas."
+
+#. module: website_page_versioning
+#. odoo-python
+#: code:addons/website_page_versioning/models/website_page_schedule.py:0
+msgid "No previous version to restore."
+msgstr "No hay ninguna versión anterior que restaurar."
+
+#. module: website_page_versioning
+#. odoo-python
+#: code:addons/website_page_versioning/models/website_page_version.py:0
+msgid "No views provided."
+msgstr "No se han indicado vistas."
+
+#. module: website_page_versioning
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_version__note
+msgid "Note"
+msgstr "Nota"
+
+#. module: website_page_versioning
+#: model_terms:ir.ui.view,arch_db:website_page_versioning.website_page_version_view_form
+msgid "Notes"
+msgstr "Notas"
+
+#. module: website_page_versioning
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_schedule__message_needaction_counter
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_version__message_needaction_counter
+msgid "Number of Actions"
+msgstr "Número de acciones"
+
+#. module: website_page_versioning
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_schedule__message_has_error_counter
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_version__message_has_error_counter
+msgid "Number of errors"
+msgstr "Número de errores"
+
+#. module: website_page_versioning
+#: model:ir.model.fields,help:website_page_versioning.field_website_page_schedule__message_needaction_counter
+#: model:ir.model.fields,help:website_page_versioning.field_website_page_version__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr "Número de mensajes que requieren acción"
+
+#. module: website_page_versioning
+#: model:ir.model.fields,help:website_page_versioning.field_website_page_schedule__message_has_error_counter
+#: model:ir.model.fields,help:website_page_versioning.field_website_page_version__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr "Número de mensajes con error de envío"
+
+#. module: website_page_versioning
+#. odoo-python
+#: code:addons/website_page_versioning/models/website_page_schedule.py:0
+msgid ""
+"Only a draft version can be scheduled; version '%(name)s' is %(state)s."
+msgstr ""
+"Solo se puede programar una versión en borrador; la versión '%(name)s' está "
+"en %(state)s."
+
+#. module: website_page_versioning
+#. odoo-python
+#: code:addons/website_page_versioning/models/website_page_version.py:0
+msgid "Only draft or scheduled versions can be edited."
+msgstr "Solo las versiones en borrador o programadas pueden editarse."
+
+#. module: website_page_versioning
+#. odoo-python
+#: code:addons/website_page_versioning/models/website_page_version.py:0
+msgid ""
+"Only one version of this page can be published at a time. Activate another "
+"version instead of having two published versions."
+msgstr ""
+"Solo puede haber una versión publicada de esta página a la vez. Active otra "
+"versión en lugar de tener dos versiones publicadas."
+
+#. module: website_page_versioning
+#: model_terms:ir.ui.view,arch_db:website_page_versioning.compare_view
+msgid "Open draft"
+msgstr "Abrir borrador"
+
+#. module: website_page_versioning
+#: model_terms:ir.ui.view,arch_db:website_page_versioning.compare_view
+msgid "Open published"
+msgstr "Abrir publicada"
+
+#. module: website_page_versioning
+#: model:ir.model.fields,help:website_page_versioning.field_website_page_version__published_override_url
+msgid ""
+"Optional URL used as the published side of the comparison. Set it to compare"
+" a version against a page served outside the website.page catalog."
+msgstr ""
+"URL opcional usada como lado publicado de la comparación. Úsela para "
+"comparar una versión con una página servida fuera del catálogo website.page."
+
+#. module: website_page_versioning
+#: model_terms:ir.ui.view,arch_db:website_page_versioning.website_page_version_view_form
+msgid "Optional live URL to compare this version against."
+msgstr "URL pública opcional con la que comparar esta versión."
+
+#. module: website_page_versioning
+#: model:ir.model.fields,help:website_page_versioning.field_website_page_schedule__priority
+msgid "Ordering hint used to process the due campaigns (lower first)."
+msgstr ""
+"Sugerencia de orden para procesar las campañas vencidas (menor primero)."
+
+#. module: website_page_versioning
+#. odoo-python
+#: code:addons/website_page_versioning/models/website_page_schedule.py:0
+msgid "Overlapping campaign"
+msgstr "Campaña solapada"
+
+#. module: website_page_versioning
+#: model:ir.model,name:website_page_versioning.model_website_page
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_schedule__page_id
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_version__page_id
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_version_create_wizard__page_id
+#: model_terms:ir.ui.view,arch_db:website_page_versioning.website_page_schedule_view_search
+#: model_terms:ir.ui.view,arch_db:website_page_versioning.website_page_version_view_search
+msgid "Page"
+msgstr "Página"
+
+#. module: website_page_versioning
+#: model:ir.actions.act_window,name:website_page_versioning.action_website_page_version
+#: model:ir.ui.menu,name:website_page_versioning.menu_website_page_version
+msgid "Page Versions"
+msgstr "Versiones de página"
+
+#. module: website_page_versioning
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_schedule__previous_version_id
+msgid "Previous Version"
+msgstr "Versión anterior"
+
+#. module: website_page_versioning
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_schedule__priority
+msgid "Priority"
+msgstr "Prioridad"
+
+#. module: website_page_versioning
+#. odoo-python
+#: code:addons/website_page_versioning/models/website_page_schedule.py:0
+msgid "Processing failed, see server log. Reference: %s"
+msgstr ""
+"El procesamiento ha fallado. Consulta el registro del servidor. Referencia: "
+"%s"
+
+#. module: website_page_versioning
+#. odoo-javascript
+#: code:addons/website_page_versioning/static/src/xml/draft_banner.xml:0
+msgid "Publish version"
+msgstr "Publicar versión"
+
+#. module: website_page_versioning
+#. odoo-javascript
+#: code:addons/website_page_versioning/static/src/js/draft_banner.js:0
+#: model:ir.model.fields.selection,name:website_page_versioning.selection__website_page_version__state__published
+#: model_terms:ir.ui.view,arch_db:website_page_versioning.website_page_version_view_search
+msgid "Published"
+msgstr "Publicada"
+
+#. module: website_page_versioning
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_version__published_override_url
+msgid "Published URL (comparison)"
+msgstr "URL publicada (comparación)"
+
+#. module: website_page_versioning
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_schedule__rating_ids
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_version__rating_ids
+msgid "Ratings"
+msgstr "Valoraciones"
+
+#. module: website_page_versioning
+#: model:ir.model.fields.selection,name:website_page_versioning.selection__website_page_schedule__end_behavior__restore
+msgid "Restore previous version"
+msgstr "Restaurar la versión anterior"
+
+#. module: website_page_versioning
+#. odoo-python
+#: code:addons/website_page_versioning/models/website_page_schedule.py:0
+msgid "Restored previous version."
+msgstr "Se ha restaurado la versión anterior."
+
+#. module: website_page_versioning
+#: model:ir.model.fields,help:website_page_versioning.field_website_page_schedule__website_id
+msgid "Restrict to a specific website."
+msgstr "Restringir a un sitio web concreto."
+
+#. module: website_page_versioning
+#: model:ir.model.fields.selection,name:website_page_versioning.selection__website_page_schedule_log__action__rollback
+msgid "Rollback"
+msgstr "Reversión"
+
+#. module: website_page_versioning
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_schedule__message_has_sms_error
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_version__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr "Error de envío de SMS"
+
+#. module: website_page_versioning
+#. odoo-python
+#: code:addons/website_page_versioning/tests/test_actions.py:0
+msgid "Same message"
+msgstr "Mismo mensaje"
+
+#. module: website_page_versioning
+#. odoo-javascript
+#: code:addons/website_page_versioning/static/src/js/website_page_versioning_plugin.js:0
+msgid "Save as version"
+msgstr "Guardar como versión"
+
+#. module: website_page_versioning
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_schedule_log__schedule_id
+#: model_terms:ir.ui.view,arch_db:website_page_versioning.website_page_schedule_view_form
+msgid "Schedule"
+msgstr "Programar"
+
+#. module: website_page_versioning
+#: model_terms:ir.actions.act_window,help:website_page_versioning.action_website_page_schedule
+msgid "Schedule a version to be activated during a date range."
+msgstr "Programe una versión para activarla durante un rango de fechas."
+
+#. module: website_page_versioning
+#. odoo-javascript
+#: code:addons/website_page_versioning/static/src/js/draft_banner.js:0
+#: model:ir.model.fields.selection,name:website_page_versioning.selection__website_page_schedule__state__scheduled
+#: model:ir.model.fields.selection,name:website_page_versioning.selection__website_page_version__state__scheduled
+#: model_terms:ir.ui.view,arch_db:website_page_versioning.website_page_schedule_view_search
+msgid "Scheduled"
+msgstr "Programada"
+
+#. module: website_page_versioning
+#: model:ir.model.fields,help:website_page_versioning.field_website_page_version__source_version_id
+msgid ""
+"Select an existing version to copy its snapshot into the new version. Only "
+"available while creating the record."
+msgstr ""
+"Seleccione una versión existente para copiar su instantánea en la nueva "
+"versión. Solo disponible al crear el registro."
+
+#. module: website_page_versioning
+#: model:ir.model.fields,help:website_page_versioning.field_website_page_version__arch_db_snapshot
+msgid ""
+"Serialized JSON dict {lang_code: xml_arch} with the full translatable "
+"arch_db content. Editable while in draft state to support the builder draft "
+"editing mode. When a version is created with an empty snapshot, the current "
+"page content is captured automatically."
+msgstr ""
+"Diccionario JSON serializado {lang_code: xml_arch} con el contenido arch_db "
+"traducible completo. Editable en estado borrador para soportar el modo de "
+"edición de borrador del constructor. Cuando se crea una versión con "
+"instantánea vacía, el contenido actual de la página se captura "
+"automáticamente."
+
+#. module: website_page_versioning
+#: model:ir.model.fields,help:website_page_versioning.field_website_page_version_structure__arch_db_snapshot
+msgid "Serialized JSON dict {lang_code: xml_arch}."
+msgstr "Diccionario JSON serializado {lang_code: xml_arch}."
+
+#. module: website_page_versioning
+#: model_terms:ir.ui.view,arch_db:website_page_versioning.website_page_version_view_form
+msgid "Set as draft"
+msgstr "Poner en borrador"
+
+#. module: website_page_versioning
+#. odoo-python
+#: code:addons/website_page_versioning/tests/test_actions.py:0
+msgid "Simulated activation failure"
+msgstr "Fallo simulado de activación"
+
+#. module: website_page_versioning
+#. odoo-python
+#: code:addons/website_page_versioning/tests/test_actions.py:0
+msgid "Simulated finish failure"
+msgstr "Fallo simulado de finalización"
+
+#. module: website_page_versioning
+#: model:ir.model.fields.selection,name:website_page_versioning.selection__website_page_schedule_log__action__skip
+msgid "Skipped (overlap)"
+msgstr "Omitida (solape)"
+
+#. module: website_page_versioning
+#. odoo-python
+#: code:addons/website_page_versioning/models/website_page_schedule.py:0
+msgid "Skipped: campaign '%s' won and this campaign window has ended."
+msgstr ""
+"Omitida: la campaña '%s' tiene prioridad y el periodo de esta campaña ha "
+"terminado."
+
+#. module: website_page_versioning
+#. odoo-python
+#: code:addons/website_page_versioning/models/website_page_schedule.py:0
+msgid "Skipped: lower priority campaign '%s' won."
+msgstr "Omitida: ganó la campaña '%s' con prioridad más baja."
+
+#. module: website_page_versioning
+#: model_terms:ir.ui.view,arch_db:website_page_versioning.website_page_version_view_form
+msgid "Snapshot"
+msgstr "Instantánea"
+
+#. module: website_page_versioning
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_version__snapshot_hash
+msgid "Snapshot Hash"
+msgstr "Hash de instantánea"
+
+#. module: website_page_versioning
+#. odoo-python
+#: code:addons/website_page_versioning/models/website_page_version.py:0
+msgid "Snapshot content is not valid JSON: %s"
+msgstr "El contenido de la instantánea no es JSON válido: %s"
+
+#. module: website_page_versioning
+#. odoo-python
+#: code:addons/website_page_versioning/models/website_page_version.py:0
+msgid "Snapshot content is not valid XML: %s"
+msgstr "El contenido de la instantánea no es XML válido: %s"
+
+#. module: website_page_versioning
+#. odoo-python
+#: code:addons/website_page_versioning/models/website_page_version.py:0
+msgid "Snapshot content must be a JSON object keyed by language."
+msgstr ""
+"El contenido de la instantánea debe ser un objeto JSON indexado por idioma."
+
+#. module: website_page_versioning
+#. odoo-python
+#: code:addons/website_page_versioning/models/website_page_version.py:0
+msgid "Snapshot content must be valid JSON: %s"
+msgstr "El contenido de la instantánea debe ser JSON válido: %s"
+
+#. module: website_page_versioning
+#. odoo-python
+#: code:addons/website_page_versioning/models/website_page_version.py:0
+msgid "Snapshot content must map language codes to XML strings."
+msgstr ""
+"El contenido de la instantánea debe asociar códigos de idioma a cadenas XML."
+
+#. module: website_page_versioning
+#: model:ir.model.fields,help:website_page_versioning.field_website_page_version__view_id
+msgid "Specific view serving the page at capture time (traceability)."
+msgstr ""
+"Vista concreta que sirve la página en el momento de la captura "
+"(trazabilidad)."
+
+#. module: website_page_versioning
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_schedule__state
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_version__state
+#: model_terms:ir.ui.view,arch_db:website_page_versioning.website_page_schedule_view_search
+#: model_terms:ir.ui.view,arch_db:website_page_versioning.website_page_version_view_search
+msgid "State"
+msgstr "Estado"
+
+#. module: website_page_versioning
+#: model_terms:ir.ui.view,arch_db:website_page_versioning.compare_view
+msgid "Sync scroll"
+msgstr "Sincronizar scroll"
+
+#. module: website_page_versioning
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_version__target_type
+msgid "Target"
+msgstr "Destino"
+
+#. module: website_page_versioning
+#: model_terms:ir.ui.view,arch_db:website_page_versioning.website_page_version_view_form
+msgid "Technical"
+msgstr "Técnico"
+
+#. module: website_page_versioning
+#. odoo-python
+#: code:addons/website_page_versioning/tests/test_actions.py:0
+msgid "Test failure"
+msgstr "Fallo de prueba"
+
+#. module: website_page_versioning
+#. odoo-python
+#: code:addons/website_page_versioning/models/website_page_schedule.py:0
+msgid "The scheduled version must belong to the selected page."
+msgstr "La versión programada debe pertenecer a la página seleccionada."
+
+#. module: website_page_versioning
+#: model:ir.model.constraint,message:website_page_versioning.constraint_website_page_schedule_date_range_check
+msgid "The start date must be before the end date."
+msgstr "La fecha de inicio debe ser anterior a la fecha de fin."
+
+#. module: website_page_versioning
+#. odoo-python
+#: code:addons/website_page_versioning/models/website_page_version.py:0
+msgid "The version is not linked to a page."
+msgstr "La versión no está vinculada a una página."
+
+#. module: website_page_versioning
+#. odoo-python
+#: code:addons/website_page_versioning/models/website_page_schedule.py:0
+msgid "This campaign overlaps with: %s."
+msgstr "Esta campaña se solapa con: %s."
+
+#. module: website_page_versioning
+#: model_terms:ir.ui.view,arch_db:website_page_versioning.website_page_version_view_form
+msgid "This replaces the draft content with the current content. Continue?"
+msgstr ""
+"Esto reemplaza el contenido del borrador por el contenido actual. "
+"¿Continuar?"
+
+#. module: website_page_versioning
+#. odoo-javascript
+#: code:addons/website_page_versioning/static/src/xml/draft_banner.xml:0
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_schedule__version_id
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_version_structure__version_id
+msgid "Version"
+msgstr "Versión"
+
+#. module: website_page_versioning
+#. odoo-python
+#: code:addons/website_page_versioning/models/website_page_schedule.py:0
+msgid "Version %s activated."
+msgstr "Versión %s activada."
+
+#. module: website_page_versioning
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page__version_count
+msgid "Version Count"
+msgstr "Nº de versiones"
+
+#. module: website_page_versioning
+#. odoo-javascript
+#: code:addons/website_page_versioning/static/src/js/website_page_versioning_plugin.js:0
+msgid "Version activated."
+msgstr "Versión activada."
+
+#. module: website_page_versioning
+#. odoo-javascript
+#: code:addons/website_page_versioning/static/src/js/website_page_versioning_plugin.js:0
+msgid "Version created."
+msgstr "Versión creada."
+
+#. module: website_page_versioning
+#. odoo-javascript
+#: code:addons/website_page_versioning/static/src/xml/draft_banner.xml:0
+#: model:ir.ui.menu,name:website_page_versioning.menu_website_page_versioning
+msgid "Versioning"
+msgstr "Versionado"
+
+#. module: website_page_versioning
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page__version_ids
+#: model_terms:ir.ui.view,arch_db:website_page_versioning.website_page_view_form_inherit_versioning
+#: model_terms:ir.ui.view,arch_db:website_page_versioning.website_page_view_tree_inherit_versioning
+msgid "Versions"
+msgstr "Versiones"
+
+#. module: website_page_versioning
+#: model_terms:ir.actions.act_window,help:website_page_versioning.action_website_page_version
+msgid ""
+"Versions are frozen snapshots (all languages plus embedded\n"
+"                oe_structure blocks) that can be activated or scheduled\n"
+"                without changing the page URL."
+msgstr ""
+"Las versiones son instantáneas congeladas (todos los idiomas más los bloques\n"
+"                oe_structure embebidos) que se pueden activar o programar\n"
+"                sin cambiar la URL de la página."
+
+#. module: website_page_versioning
+#: model:ir.model,name:website_page_versioning.model_ir_ui_view
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_version__view_id
+msgid "View"
+msgstr "Vista"
+
+#. module: website_page_versioning
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_version_structure__view_key
+msgid "View Key"
+msgstr "Clave de vista"
+
+#. module: website_page_versioning
+#. odoo-javascript
+#: code:addons/website_page_versioning/static/src/xml/draft_banner.xml:0
+msgid "View all"
+msgstr "Ver todas"
+
+#. module: website_page_versioning
+#: model_terms:ir.ui.view,arch_db:website_page_versioning.layout_preview_ribbon
+msgid "View all versions"
+msgstr "Ver todas las versiones"
+
+#. module: website_page_versioning
+#. odoo-javascript
+#: code:addons/website_page_versioning/static/src/xml/draft_banner.xml:0
+msgid "View published"
+msgstr "Ver publicada"
+
+#. module: website_page_versioning
+#. odoo-python
+#: code:addons/website_page_versioning/models/website_page_version.py:0
+msgid "Views not found."
+msgstr "Vistas no encontradas."
+
+#. module: website_page_versioning
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_schedule__website_id
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_version__website_id
+msgid "Website"
+msgstr "Sitio web"
+
+#. module: website_page_versioning
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_schedule__website_message_ids
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_version__website_message_ids
+msgid "Website Messages"
+msgstr "Mensajes del sitio web"
+
+#. module: website_page_versioning
+#: model:ir.model,name:website_page_versioning.model_website_page_schedule_log
+msgid "Website Page Schedule Log"
+msgstr "Registro de programación de versión de página"
+
+#. module: website_page_versioning
+#: model:ir.model,name:website_page_versioning.model_website_page_version
+msgid "Website Page Version"
+msgstr "Versión de página web"
+
+#. module: website_page_versioning
+#: model:ir.model,name:website_page_versioning.model_website_page_schedule
+msgid "Website Page Version Schedule"
+msgstr "Programación de versión de página web"
+
+#. module: website_page_versioning
+#: model:ir.model,name:website_page_versioning.model_website_page_version_structure
+msgid "Website Page Version oe_structure Snapshot"
+msgstr "Instantánea oe_structure de versión de página web"
+
+#. module: website_page_versioning
+#: model:ir.actions.server,name:website_page_versioning.ir_cron_process_page_schedules_ir_actions_server
+msgid "Website Page Versioning: process scheduled campaigns"
+msgstr "Website Page Versioning: procesar campañas programadas"
+
+#. module: website_page_versioning
+#: model:ir.model.fields,help:website_page_versioning.field_website_page_schedule__website_message_ids
+#: model:ir.model.fields,help:website_page_versioning.field_website_page_version__website_message_ids
+msgid "Website communication history"
+msgstr "Historial de comunicaciones del sitio web"
+
+#. module: website_page_versioning
+#: model:ir.model.fields.selection,name:website_page_versioning.selection__website_page_version__target_type__page
+msgid "Website page"
+msgstr "Página web"
+
+#. module: website_page_versioning
+#: model_terms:ir.ui.view,arch_db:website_page_versioning.website_page_version_view_form
+msgid "What changes in this version?"
+msgstr "¿Qué cambia en esta versión?"
+
+#. module: website_page_versioning
+#: model:ir.model.fields,help:website_page_versioning.field_website_page_schedule__date_end
+msgid ""
+"When set, the previous version is restored on this date and the campaign "
+"ends."
+msgstr ""
+"Si se rellena, la versión anterior se restaura en esta fecha y la campaña "
+"termina."
+
+#. module: website_page_versioning
+#: model_terms:ir.actions.act_window,help:website_page_versioning.action_website_page_schedule
+msgid ""
+"When the campaign ends, the previous version is restored\n"
+"                automatically. Leave the end date empty to keep the version\n"
+"                active until the campaign is cancelled."
+msgstr ""
+"Cuando termina la campaña, la versión anterior se restaura\n"
+"                automáticamente. Deje la fecha de fin vacía para mantener la\n"
+"                versión activa hasta cancelar la campaña."
+
+#. module: website_page_versioning
+#. odoo-javascript
+#: code:addons/website_page_versioning/static/src/js/website_page_versioning_plugin.js:0
+msgid "You have unsaved changes in this draft. Discard them and continue?"
+msgstr ""
+"Tiene cambios sin guardar en este borrador. ¿Descartarlos y continuar?"
+
+#. module: website_page_versioning
+#: model_terms:ir.ui.view,arch_db:website_page_versioning.website_page_schedule_view_form
+msgid "e.g. Christmas campaign"
+msgstr "p. ej. campaña de Navidad"
+
+#. module: website_page_versioning
+#: model_terms:ir.ui.view,arch_db:website_page_versioning.website_page_version_create_wizard_view_form
+#: model_terms:ir.ui.view,arch_db:website_page_versioning.website_page_version_view_form
+msgid "e.g. Homepage Christmas 2025"
+msgstr "p. ej. Portada Navidad 2025"
+
+#. module: website_page_versioning
+#: model:ir.model.fields,field_description:website_page_versioning.field_website_page_version__structure_snapshot_ids
+#: model_terms:ir.ui.view,arch_db:website_page_versioning.website_page_version_view_form
+msgid "oe_structure Snapshots"
+msgstr "Instantáneas de oe_structure"
+
+#. module: website_page_versioning
+#: model:ir.model.fields,help:website_page_versioning.field_website_page_version__snapshot_hash
+msgid ""
+"sha1 of the normalized snapshot, for integrity and duplicate detection."
+msgstr ""
+"sha1 de la instantánea normalizada, para integridad y detección de "
+"duplicados."

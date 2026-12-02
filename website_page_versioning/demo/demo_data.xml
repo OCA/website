@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!--
+    Demo data for website_page_versioning.
+
+    Creates two draft versions of the standard contact us page and a
+    scheduled campaign so the module can be tested immediately after
+    installing the database with demo data.
+-->
+<odoo>
+    <function model="website.page.version" name="action_create_demo_data" />
+</odoo>

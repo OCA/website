@@ -1,0 +1,11 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_website_page_version_user,website.page.version user,model_website_page_version,base.group_user,1,0,0,0
+access_website_page_version_designer,website.page.version designer,model_website_page_version,website.group_website_designer,1,1,1,1
+access_website_page_version_structure_user,website.page.version.structure user,model_website_page_version_structure,base.group_user,1,0,0,0
+access_website_page_version_structure_designer,website.page.version.structure designer,model_website_page_version_structure,website.group_website_designer,1,1,1,1
+access_website_page_schedule_user,website.page.schedule user,model_website_page_schedule,base.group_user,1,0,0,0
+access_website_page_schedule_designer,website.page.schedule designer,model_website_page_schedule,website.group_website_designer,1,1,1,1
+access_website_page_schedule_log_user,website.page.schedule.log user,model_website_page_schedule_log,base.group_user,1,0,0,0
+access_website_page_schedule_log_designer,website.page.schedule.log designer,model_website_page_schedule_log,website.group_website_designer,1,1,1,1
+access_website_page_version_create_wizard_user,website.page.version.create.wizard user,model_website_page_version_create_wizard,base.group_user,1,0,0,0
+access_website_page_version_create_wizard_designer,website.page.version.create.wizard designer,model_website_page_version_create_wizard,website.group_website_designer,1,1,1,1

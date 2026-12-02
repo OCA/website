@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<odoo>
+    <!-- Preview ribbon shown when a page is rendered with ?wpv_version_id=. -->
+    <template id="layout_preview_ribbon" inherit_id="website.layout">
+        <xpath expr="//body/*[1]" position="before">
+            <t
+                t-set="wpv_version"
+                t-value="request.env.context.get('wpv_preview_version')"
+            />
+            <t t-if="wpv_version">
+                <div
+                    class="o_website_page_versioning_preview_ribbon w-100 text-center m-0"
+                >
+                    <i class="fa fa-eye me-1" role="img" />
+                    Previewing version:
+                    <strong t-out="wpv_version['name']" />
+                    <t t-if="wpv_version.get('is_published')">
+                    <span class="badge rounded-pill text-bg-light ms-2">Published</span>
+                </t>
+                    <t t-else="">
+                    <span class="badge rounded-pill text-bg-light ms-2">
+                        <t t-out="wpv_version['state_label']" />
+                    </span>
+                </t>
+                    <a
+                    t-att-href="'/odoo/action-website_page_versioning.action_website_page_version?search_default_page_id=' + str(wpv_version.get('page_id', ''))"
+                    class="alert-link ms-2 fw-bold"
+                >View all versions</a>
+                </div>
+            </t>
+        </xpath>
+    </template>
+</odoo>
