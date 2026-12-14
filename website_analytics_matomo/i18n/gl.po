@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: Odoo Server 10.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2017-07-01 01:34+0000\n"
-"PO-Revision-Date: 2026-05-23 04:37+0000\n"
+"PO-Revision-Date: 2026-12-14 16:47+0000\n"
 "Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: Galician (https://www.transifex.com/oca/teams/23907/gl/)\n"
 "Language: gl\n"
@@ -17,33 +17,38 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.15.2\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: website_analytics_matomo
 #: model_terms:ir.ui.view,arch_db:website_analytics_matomo.res_config_settings_view_form
+#, fuzzy
 msgid "Active Time (seconds)"
-msgstr ""
+msgstr "Tempo activo (segundos)"
 
 #. module: website_analytics_matomo
 #: model:ir.model,name:website_analytics_matomo.model_res_config_settings
+#, fuzzy
 msgid "Config Settings"
-msgstr ""
+msgstr "Axustes de configuración"
 
 #. module: website_analytics_matomo
 #: model_terms:ir.ui.view,arch_db:website_analytics_matomo.res_config_settings_view_form
+#, fuzzy
 msgid "Enable User ID"
-msgstr ""
+msgstr "Activar o ID de usuario"
 
 #. module: website_analytics_matomo
 #: model_terms:ir.ui.view,arch_db:website_analytics_matomo.res_config_settings_view_form
+#, fuzzy
 msgid "Enable heartbeat"
-msgstr ""
+msgstr "Activar o heartbeat"
 
 #. module: website_analytics_matomo
 #: model:ir.model.fields,help:website_analytics_matomo.field_res_config_settings__matomo_heartbeat_timer
 #: model:ir.model.fields,help:website_analytics_matomo.field_website__matomo_heartbeat_timer
+#, fuzzy
 msgid "How many seconds a tab needs to be active to be counted as viewed."
-msgstr ""
+msgstr "Cantos segundos debe estar activa unha lapela para contarse como vista."
 
 #. module: website_analytics_matomo
 #: model:ir.model.fields,field_description:website_analytics_matomo.field_res_config_settings__has_matomo_analytics
@@ -54,25 +59,29 @@ msgstr "Matomo Analítica Web"
 #. module: website_analytics_matomo
 #: model:ir.model.fields,field_description:website_analytics_matomo.field_res_config_settings__matomo_enable_heartbeat
 #: model:ir.model.fields,field_description:website_analytics_matomo.field_website__matomo_enable_heartbeat
+#, fuzzy
 msgid "Matomo Enable Heartbeat"
-msgstr ""
+msgstr "Activar o heartbeat de Matomo"
 
 #. module: website_analytics_matomo
 #: model:ir.model.fields,field_description:website_analytics_matomo.field_res_config_settings__matomo_enable_userid
 #: model:ir.model.fields,field_description:website_analytics_matomo.field_website__matomo_enable_userid
+#, fuzzy
 msgid "Matomo Enable Userid"
-msgstr ""
+msgstr "Activar o ID de usuario de Matomo"
 
 #. module: website_analytics_matomo
 #: model:ir.model.fields,field_description:website_analytics_matomo.field_website__matomo_get_userid
+#, fuzzy
 msgid "Matomo Get Userid"
-msgstr ""
+msgstr "Obter o ID de usuario de Matomo"
 
 #. module: website_analytics_matomo
 #: model:ir.model.fields,field_description:website_analytics_matomo.field_res_config_settings__matomo_heartbeat_timer
 #: model:ir.model.fields,field_description:website_analytics_matomo.field_website__matomo_heartbeat_timer
+#, fuzzy
 msgid "Matomo Heartbeat Timer"
-msgstr ""
+msgstr "Temporizador do heartbeat de Matomo"
 
 #. module: website_analytics_matomo
 #: model:ir.model.fields,field_description:website_analytics_matomo.field_res_config_settings__matomo_analytics_host
@@ -82,8 +91,9 @@ msgstr "Host Matomo"
 
 #. module: website_analytics_matomo
 #: model:ir.model.fields,field_description:website_analytics_matomo.field_website__matomo_analytics_host_url
+#, fuzzy
 msgid "Matomo host URL"
-msgstr ""
+msgstr "URL do host de Matomo"
 
 #. module: website_analytics_matomo
 #: model:ir.model.fields,field_description:website_analytics_matomo.field_res_config_settings__matomo_analytics_id
@@ -93,6 +103,7 @@ msgstr "Matomo website ID"
 
 #. module: website_analytics_matomo
 #: model_terms:ir.ui.view,arch_db:website_analytics_matomo.res_config_settings_view_form
+#, fuzzy
 msgid ""
 "Set the Active Time in seconds. Only if the page was viewed for at least "
 "this\n"
@@ -100,6 +111,8 @@ msgid ""
 "page or focuses away from the tab)\n"
 "                                    then a ping request will be sent."
 msgstr ""
+"Estableza o tempo activo en segundos. Só se a páxina se viu durante polo "
+"menos esta cantidade de segundos executarase a solicitude de Heartbeat."
 
 #. module: website_analytics_matomo
 #: model:ir.model.fields,help:website_analytics_matomo.field_res_config_settings__matomo_analytics_id
@@ -110,14 +123,18 @@ msgstr "O ID que usa Matomo para identificar o sitio web"
 #. module: website_analytics_matomo
 #: model:ir.model.fields,help:website_analytics_matomo.field_res_config_settings__matomo_analytics_host
 #: model:ir.model.fields,help:website_analytics_matomo.field_website__matomo_analytics_host
+#, fuzzy
 msgid ""
 "The host/path your Matomo installation is accessible by on the internet."
 msgstr ""
+"O enderezo/ruta onde a súa instalación de Matomo é accesible en internet.\n"
+"Esta URL utilízase na etiqueta de seguimento que se inclúe en cada páxina."
 
 #. module: website_analytics_matomo
 #: model_terms:ir.ui.view,arch_db:website_analytics_matomo.res_config_settings_view_form
+#, fuzzy
 msgid "Track visits in Matomo Analytics"
-msgstr ""
+msgstr "Seguir as visitas en Matomo Analytics"
 
 #. module: website_analytics_matomo
 #: model:ir.model,name:website_analytics_matomo.model_website
