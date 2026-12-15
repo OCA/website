@@ -6,73 +6,89 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-16 00:46+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: website_cookiebot
 #: model_terms:ir.ui.view,arch_db:website_cookiebot.res_config_settings_view_form
+#, fuzzy
 msgid ""
 "<i class=\"o_button_icon oi oi-fw oi-arrow-right me-1\"/>\n"
 "                                How to configure Cookiebot"
 msgstr ""
+"<i class=\"o_button_icon oi oi-fw oi-arrow-right me-1\"/>\n"
+"                                Como configurar Cookiebot"
 
 #. module: website_cookiebot
 #: model_terms:ir.ui.view,arch_db:website_cookiebot.res_config_settings_view_form
+#, fuzzy
 msgid "Ask for consent on cookies usage"
-msgstr ""
+msgstr "Solicitar consentimento sobre o uso de cookies"
 
 #. module: website_cookiebot
 #: model:ir.model,name:website_cookiebot.model_res_config_settings
+#, fuzzy
 msgid "Config Settings"
-msgstr ""
+msgstr "Axustes de configuración"
 
 #. module: website_cookiebot
 #: model_terms:ir.ui.view,arch_db:website_cookiebot.cookies
+#, fuzzy
 msgid "Cookie Declaration"
-msgstr ""
+msgstr "Declaración de cookies"
 
 #. module: website_cookiebot
 #: model:ir.model.fields,field_description:website_cookiebot.field_res_config_settings__cookiebot_enabled
+#, fuzzy
 msgid "Cookiebot"
-msgstr ""
+msgstr "Cookiebot"
 
 #. module: website_cookiebot
 #: model:ir.model.fields,field_description:website_cookiebot.field_website__cookiebot_dgid
+#, fuzzy
 msgid "Cookiebot Domain Group ID"
-msgstr ""
+msgstr "ID do grupo de dominios de Cookiebot"
 
 #. module: website_cookiebot
 #: model:ir.model.fields,field_description:website_cookiebot.field_website__cookiebot_enabled
+#, fuzzy
 msgid "Cookiebot Enabled"
-msgstr ""
+msgstr "Cookiebot activado"
 
 #. module: website_cookiebot
 #: model_terms:ir.ui.view,arch_db:website_cookiebot.layout_footer_copyright
+#, fuzzy
 msgid "Cookies Policy"
-msgstr ""
+msgstr "Política de cookies"
 
 #. module: website_cookiebot
 #: model:ir.model.fields,field_description:website_cookiebot.field_res_config_settings__cookiebot_dgid
+#, fuzzy
 msgid "Domain Group ID"
-msgstr ""
+msgstr "ID do grupo de dominios"
 
 #. module: website_cookiebot
 #: model:ir.model.fields,help:website_cookiebot.field_res_config_settings__cookiebot_dgid
 #: model:ir.model.fields,help:website_cookiebot.field_website__cookiebot_dgid
+#, fuzzy
 msgid "Get this code from Cookiebot to enable it on the website."
-msgstr ""
+msgstr "Obteña este código de Cookiebot para activalo no sitio web."
 
 #. module: website_cookiebot
 #: model_terms:ir.ui.view,arch_db:website_cookiebot.res_config_settings_view_form
+#, fuzzy
 msgid "Instead of step 3, paste your Domain Group ID below:"
-msgstr ""
+msgstr "No canto do paso 3, pegue a continuación o ID do seu grupo de dominios:"
 
 #. module: website_cookiebot
 #: model:ir.model,name:website_cookiebot.model_website
+#, fuzzy
 msgid "Website"
-msgstr ""
+msgstr "Sitio web"
