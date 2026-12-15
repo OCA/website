@@ -6,34 +6,43 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-16 00:46+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: website_legal_page
 #: model_terms:ir.ui.view,arch_db:website_legal_page.legal_page
+#, fuzzy
 msgid ""
 "**COMPANY NAME** is permitted to revise these Terms at any time as it sees "
 "fit, and by using this Website you are expected to review these Terms on a "
 "regular basis."
 msgstr ""
+"**NOME DA COMPAÑÍA** ten permitido revisar estes Termos en calquera momento "
+"que o considere oportuno, e ao utilizar este sitio web espérase que vostede "
+"revise estes Termos de forma regular."
 
 #. module: website_legal_page
 #: model_terms:ir.ui.view,arch_db:website_legal_page.legal_page
+#, fuzzy
 msgid "<font style=\"font-size: 42px;\">Table of Content</font>"
-msgstr ""
+msgstr "<font style=\"font-size: 42px;\">Índice de contidos</font>"
 
 #. module: website_legal_page
 #: model_terms:ir.ui.view,arch_db:website_legal_page.legal_page
+#, fuzzy
 msgid "Assignment"
-msgstr ""
+msgstr "Asignación"
 
 #. module: website_legal_page
 #: model_terms:ir.ui.view,arch_db:website_legal_page.legal_page
+#, fuzzy
 msgid ""
 "Certain areas of this Website are restricted from being access by you and "
 "**COMPANY NAME** may further restrict access by you to any areas of this "
@@ -41,22 +50,34 @@ msgid ""
 "may have for this Website are confidential and you must maintain "
 "confidentiality as well."
 msgstr ""
+"Certas áreas deste sitio web son de acceso restrinxido para vostede, e "
+"**NOME DA EMPRESA** pode restrinxir aínda máis o acceso de vostede a "
+"calquera área deste sitio web, en calquera momento, á súa absoluta "
+"discreción. Calquera identificación de usuario e contrasinal que vostede "
+"poida ter para este sitio web son confidenciais e vostede debe manter a "
+"confidencialidade tamén."
 
 #. module: website_legal_page
 #: model_terms:ir.ui.view,arch_db:website_legal_page.legal_page
+#, fuzzy
 msgid "Governing Law &amp;amp; Jurisdiction"
-msgstr ""
+msgstr "Lei aplicable &amp;amp; xurisdición"
 
 #. module: website_legal_page
 #: model_terms:ir.ui.view,arch_db:website_legal_page.legal_page
+#, fuzzy
 msgid ""
 "If any provision of these Terms is found to be invalid under any applicable "
 "law, such provisions shall be deleted without affecting the remaining "
 "provisions herein."
 msgstr ""
+"Se algunha das disposicións das presentes condicións resultase inválida en "
+"virtude da lexislación aplicable, dita disposición será eliminada sen que "
+"iso afecte as disposicións restantes."
 
 #. module: website_legal_page
 #: model_terms:ir.ui.view,arch_db:website_legal_page.legal_page
+#, fuzzy
 msgid ""
 "In no event shall **COMPANY NAME**, nor any of its officers, directors and "
 "employees, shall be held liable for anything arising out of or in any way "
@@ -65,170 +86,265 @@ msgid ""
 "shall not be held liable for any indirect, consequential or special "
 "liability arising out of or in any way related to your use of this Website."
 msgstr ""
+"En ningún caso **NOME DA EMPRESA**, nin ningún dos seus directivos, "
+"administradores e empregados, serán considerados responsables de nada que se "
+"derive ou estea relacionado dalgún modo co uso que vostede faga deste sitio "
+"web, con independencia de que dita responsabilidade se derive dun contrato. "
+"**NOME DA EMPRESA**, incluídos os seus directivos, administradores e "
+"empregados, non serán responsables de ningunha responsabilidade indirecta, "
+"consecuente ou especial que se derive ou estea relacionada dalgún modo co "
+"uso que vostede faga deste sitio web."
 
 #. module: website_legal_page
 #: model_terms:ir.ui.view,arch_db:website_legal_page.legal_page
+#, fuzzy
 msgid ""
 "In these Website Standard Terms and Conditions, “Your Content” shall mean any audio, video text, images or other material you choose to display on this Website. By displaying Your Content, you grant **COMPANY NAME** a non-exclusive, worldwide irrevocable, sub licensable license to use, reproduce, adapt, publish, translate and distribute it in any and all media. <br/>\n"
 "                                        Your Content must be your own and must not be invading any third-party's rights. **COMPANY NAME** reserves the right to remove any of Your Content from this Website at any time without notice."
 msgstr ""
+"En estes Termos e condicións estándar do sitio web, \"O seu contido\" "
+"significará calquera audio, texto de vídeo, imaxes ou outro material que "
+"elixa mostrar neste sitio web. Ao mostrar o seu contido, outorga a ** NOME "
+"DA COMPAÑÍA ** unha licenza non exclusiva, irrevocable en todo o mundo e "
+"sublicenciable para usalo, reproducilo, adaptalo, publicalo, traducilo e "
+"distribuílo en todos e cada un dos medios. <br/>\n"
+"                                        O seu contido debe ser seu e non "
+"debe invadir os dereitos de terceiros. ** NOME DA COMPAÑÍA ** resérvase o "
+"dereito de eliminar o seu contido deste sitio web en calquera momento sen "
+"aviso previo."
 
 #. module: website_legal_page
 #: model_terms:ir.ui.view,arch_db:website_legal_page.legal_page
+#, fuzzy
 msgid "Indemnification"
-msgstr ""
+msgstr "Indemnización"
 
 #. module: website_legal_page
 #: model_terms:ir.ui.view,arch_db:website_legal_page.legal_page
+#, fuzzy
 msgid "Intellectual Property Rights"
-msgstr ""
+msgstr "Dereitos de propiedade intelectual"
 
 #. module: website_legal_page
 #: model_terms:ir.ui.view,arch_db:website_legal_page.legal_page
+#, fuzzy
 msgid "Introduction"
-msgstr ""
+msgstr "Introdución"
 
 #. module: website_legal_page
 #: model_terms:ir.ui.view,arch_db:website_legal_page.legal_page_link
+#, fuzzy
 msgid "Legal Page"
-msgstr ""
+msgstr "Aviso legal"
 
 #. module: website_legal_page
 #: model_terms:ir.ui.view,arch_db:website_legal_page.legal_page
+#, fuzzy
 msgid "Limitation of liability"
-msgstr ""
+msgstr "Limitación de responsabilidade"
 
 #. module: website_legal_page
 #: model_terms:ir.ui.view,arch_db:website_legal_page.legal_page
+#, fuzzy
 msgid "No warranties"
-msgstr ""
+msgstr "Sen garantías"
 
 #. module: website_legal_page
 #: model_terms:ir.ui.view,arch_db:website_legal_page.legal_page
+#, fuzzy
 msgid ""
 "Other than the content you own, under these Terms, **COMPANY NAME** and/or its licensors own all the intellectual property rights and materials contained in this Website. <br/>\n"
 "                                        You are granted limited license only for purposes of viewing the material contained on this Website."
 msgstr ""
+"Á parte do contido que vostede posúe, baixo estes Termos, ** NOME DA "
+"COMPAÑÍA ** e/ou os seus licenciantes posúen todos os dereitos de propiedade "
+"intelectual e os materiais contidos neste sitio web. <br/>\n"
+"                                        Concédesele unha licenza limitada só "
+"coa finalidade de ver o material contido neste sitio web."
 
 #. module: website_legal_page
 #: model_terms:ir.ui.view,arch_db:website_legal_page.legal_page
+#, fuzzy
 msgid "Restrictions"
-msgstr ""
+msgstr "Restricións"
 
 #. module: website_legal_page
 #: model_terms:ir.ui.view,arch_db:website_legal_page.legal_page
+#, fuzzy
 msgid "Severability"
-msgstr ""
+msgstr "Divisibilidade"
 
 #. module: website_legal_page
 #: model_terms:ir.ui.view,arch_db:website_legal_page.legal_page
+#, fuzzy
 msgid ""
 "THIS IS A SAMPLE PAGE! <br/>Please, edit this page to be valid with your use"
 " case."
 msgstr ""
+"ESTA É UNHA PÁXINA DE EXEMPLO! <br/>Por favor, edite esta páxina para que "
+"sexa válida para o seu caso de uso."
 
 #. module: website_legal_page
 #: model_terms:ir.ui.view,arch_db:website_legal_page.legal_page
+#, fuzzy
 msgid ""
 "The **COMPANY NAME** is allowed to assign, transfer, and subcontract its "
 "rights and/or obligations under these Terms without any notification. "
 "However, you are not allowed to assign, transfer, or subcontract any of your"
 " rights and/or obligations under these Terms."
 msgstr ""
+"** NOME DA COMPAÑÍA ** pode ceder, transferir e subcontratar os seus "
+"dereitos e/ou obrigas baixo estes Termos sen notificación algunha. Porén, "
+"non se lle permite ceder, transferir ou subcontratar ningún dos seus "
+"dereitos e/ou obrigas baixo estes Termos."
 
 #. module: website_legal_page
 #: model_terms:ir.ui.view,arch_db:website_legal_page.legal_page
+#, fuzzy
 msgid ""
 "These Terms will be governed by and interpreted in accordance with the laws "
 "of the State of **COUNTRY**, and you submit to the non-exclusive "
 "jurisdiction of the state and federal courts located in **COUNTRY** for the "
 "resolution of any disputes."
 msgstr ""
+"Estes Termos rexeranse e interpretaranse de acordo coas leis do estado de ** "
+"PAÍS **, e vostede sométese á xurisdición non exclusiva dos tribunais "
+"estatais e federais situados en ** PAÍS ** para a resolución de calquera "
+"disputa."
 
 #. module: website_legal_page
 #: model_terms:ir.ui.view,arch_db:website_legal_page.legal_page
+#, fuzzy
 msgid ""
 "These Website Standard Terms and Conditions written on this webpage shall manage your use of our website, **WEBSITE NAME** accessible at **WEBSITE URL**. <br/>\n"
 "                                        These Terms will be applied fully and affect to your use of this Website. By using this Website, you agreed to accept all terms and conditions written in here. You must not use this Website if you disagree with any of these Website Standard Terms and Conditions. <br/>\n"
 "                                        Minors or people below 18 years old are not allowed to use this Website."
 msgstr ""
+"Estes Termos e condicións estándar do sitio web escritos nesta páxina web "
+"rexerán o seu uso do noso sitio web, ** NOME DO SITIO WEB ** accesible en ** "
+"URL DO SITIO WEB **. <br/>\n"
+"                                        Estes Termos aplicaranse na súa "
+"totalidade e afectarán o seu uso deste sitio web. Ao utilizar este sitio "
+"web, vostede aceptou todos os termos e condicións escritos aquí. Non debe "
+"utilizar este sitio web se non está de acordo con ningún destes Termos e "
+"condicións estándar do sitio web. <br/>\n"
+"                                        Os menores de idade ou persoas "
+"menores de 18 anos non poden utilizar este sitio web."
 
 #. module: website_legal_page
 #: model_terms:ir.ui.view,arch_db:website_legal_page.legal_page
+#, fuzzy
 msgid ""
 "This Website is provided “as is,” with all faults, and **COMPANY NAME** "
 "express no representations or warranties, of any kind related to this "
 "Website or the materials contained on this Website. Also, nothing contained "
 "on this Website shall be interpreted as advising you."
 msgstr ""
+"Este sitio web proporciónase \"tal cal\", con todas as fallas, e ** NOME DA "
+"COMPAÑÍA ** non expresa representacións nin garantías de ningún tipo "
+"relacionadas con este sitio web ou os materiais contidos neste sitio web. "
+"Ademais, nada do contido neste sitio web se interpretará como un consello "
+"para vostede."
 
 #. module: website_legal_page
 #: model_terms:ir.ui.view,arch_db:website_legal_page.legal_page
+#, fuzzy
 msgid "Variation of Terms"
-msgstr ""
+msgstr "Variación dos Termos"
 
 #. module: website_legal_page
 #: model_terms:ir.ui.view,arch_db:website_legal_page.legal_page
+#, fuzzy
 msgid "You are specifically restricted from all of the following:"
-msgstr ""
+msgstr "Vostede ten especificamente prohibido todo o seguinte:"
 
 #. module: website_legal_page
 #: model_terms:ir.ui.view,arch_db:website_legal_page.legal_page
+#, fuzzy
 msgid ""
 "You hereby indemnify to the fullest extent **COMPANY NAME** from and against"
 " any and/or all liabilities, costs, demands, causes of action, damages and "
 "expenses arising in any way related to your breach of any of the provisions "
 "of these Terms."
 msgstr ""
+"Por medio da presente, vostede indemniza na maior medida posible a ** NOME "
+"DA COMPAÑÍA ** de e contra calquera e/ou todas as responsabilidades, custos, "
+"demandas, causas de acción, danos e gastos que xurdan de calquera xeito en "
+"relación co seu incumprimento de calquera das disposicións destes Termos."
 
 #. module: website_legal_page
 #: model_terms:ir.ui.view,arch_db:website_legal_page.legal_page
+#, fuzzy
 msgid "Your Content"
-msgstr ""
+msgstr "O seu contido"
 
 #. module: website_legal_page
 #: model_terms:ir.ui.view,arch_db:website_legal_page.legal_page
+#, fuzzy
 msgid ""
 "engaging in any data mining, data harvesting, data extracting or any other "
 "similar activity in relation to this Website;"
 msgstr ""
+"participar en calquera actividade de minería de datos, recollida de datos, "
+"extracción de datos ou calquera outra actividade similar en relación con "
+"este sitio web;"
 
 #. module: website_legal_page
 #: model_terms:ir.ui.view,arch_db:website_legal_page.legal_page
+#, fuzzy
 msgid "publicly performing and/or showing any Website material;"
 msgstr ""
+"executar, reproducir e/ou mostrar publicamente calquera material do sitio "
+"web;"
 
 #. module: website_legal_page
 #: model_terms:ir.ui.view,arch_db:website_legal_page.legal_page
+#, fuzzy
 msgid "publishing any Website material in any other media;"
-msgstr ""
+msgstr "publicar calquera material do sitio web en calquera outro medio;"
 
 #. module: website_legal_page
 #: model_terms:ir.ui.view,arch_db:website_legal_page.legal_page
+#, fuzzy
 msgid ""
 "selling, sublicensing and/or otherwise commercializing any Website material;"
 msgstr ""
+"vender, sublicenciar e/ou comercializar de calquera outro xeito calquera "
+"material do sitio web;"
 
 #. module: website_legal_page
 #: model_terms:ir.ui.view,arch_db:website_legal_page.legal_page
+#, fuzzy
 msgid ""
 "using this Website contrary to applicable laws and regulations, or in any "
 "way may cause harm to the Website, or to any person or business entity;"
 msgstr ""
+"utilizar este sitio web de forma contraria ás leis e normativas aplicables, "
+"ou que de calquera forma poida causar danos ao sitio web, ou a calquera "
+"entidade comercial ou persoa;"
 
 #. module: website_legal_page
 #: model_terms:ir.ui.view,arch_db:website_legal_page.legal_page
+#, fuzzy
 msgid ""
 "using this Website in any way that impacts user access to this Website;"
 msgstr ""
+"utilizar este sitio web de calquera forma que afecte o acceso dos usuarios a "
+"este sitio web;"
 
 #. module: website_legal_page
 #: model_terms:ir.ui.view,arch_db:website_legal_page.legal_page
+#, fuzzy
 msgid ""
 "using this Website in any way that is or may be damaging to this Website;"
 msgstr ""
+"utilizar este sitio web de calquera forma que sexa ou poida ser prexudicial "
+"para o mesmo;"
 
 #. module: website_legal_page
 #: model_terms:ir.ui.view,arch_db:website_legal_page.legal_page
+#, fuzzy
 msgid "using this Website to engage in any advertising or marketing."
 msgstr ""
+"usar este sitio web para participar en calquera tipo de publicidade ou "
+"márketing."
