@@ -6,158 +6,190 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-16 00:46+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: website_blog_scheduled_publication
 #: model_terms:ir.ui.view,arch_db:website_blog_scheduled_publication.view_blog_post_form_scheduled
+#, fuzzy
 msgid "<span class=\"o_stat_text\">Publish</span>"
-msgstr ""
+msgstr "<span class=\"o_stat_text\">Publicar</span>"
 
 #. module: website_blog_scheduled_publication
 #: model_terms:ir.ui.view,arch_db:website_blog_scheduled_publication.view_blog_post_form_scheduled
+#, fuzzy
 msgid "<span class=\"o_stat_text\">Schedule</span>"
-msgstr ""
+msgstr "<span class=\"o_stat_text\">Programar</span>"
 
 #. module: website_blog_scheduled_publication
 #: model_terms:ir.ui.view,arch_db:website_blog_scheduled_publication.view_blog_post_form_scheduled
+#, fuzzy
 msgid "<span>This post is scheduled for </span>"
-msgstr ""
+msgstr "<span>Esta entrada está programada para </span>"
 
 #. module: website_blog_scheduled_publication
 #: model:ir.model,name:website_blog_scheduled_publication.model_blog_post
 #: model:ir.model.fields,field_description:website_blog_scheduled_publication.field_blog_post_schedule_date__blog_post_id
+#, fuzzy
 msgid "Blog Post"
-msgstr ""
+msgstr "Publicación do blog"
 
 #. module: website_blog_scheduled_publication
 #: model:ir.model.fields,field_description:website_blog_scheduled_publication.field_blog_post_schedule_date__create_uid
+#, fuzzy
 msgid "Created by"
-msgstr ""
+msgstr "Creado por"
 
 #. module: website_blog_scheduled_publication
 #: model:ir.model.fields,field_description:website_blog_scheduled_publication.field_blog_post_schedule_date__create_date
+#, fuzzy
 msgid "Created on"
-msgstr ""
+msgstr "Creado o"
 
 #. module: website_blog_scheduled_publication
 #: model_terms:ir.ui.view,arch_db:website_blog_scheduled_publication.blog_post_schedule_date_view_form
+#, fuzzy
 msgid "Discard"
-msgstr ""
+msgstr "Descartar"
 
 #. module: website_blog_scheduled_publication
 #: model:ir.model.fields,field_description:website_blog_scheduled_publication.field_blog_post_schedule_date__display_name
+#, fuzzy
 msgid "Display Name"
-msgstr ""
+msgstr "Nome para mostrar"
 
 #. module: website_blog_scheduled_publication
 #: model:ir.model.fields,field_description:website_blog_scheduled_publication.field_blog_post_schedule_date__id
+#, fuzzy
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #. module: website_blog_scheduled_publication
 #: model:ir.model.fields,help:website_blog_scheduled_publication.field_blog_post__is_scheduled
+#, fuzzy
 msgid "If checked, the blog post will be scheduled for publication."
-msgstr ""
+msgstr "Se está marcado, a entrada do blog programarase para a súa publicación."
 
 #. module: website_blog_scheduled_publication
 #: model:ir.model.fields,help:website_blog_scheduled_publication.field_blog_post__scheduled_publication_date
+#, fuzzy
 msgid ""
 "If set, the blog post will be automatically published on this date and time."
 " Leave empty to publish immediately."
 msgstr ""
+"Se se define, a entrada do blog publicarase automaticamente nesta data e "
+"hora. Déixeo baleiro para publicar de inmediato."
 
 #. module: website_blog_scheduled_publication
 #: model:ir.model.fields,field_description:website_blog_scheduled_publication.field_blog_post_schedule_date__write_uid
+#, fuzzy
 msgid "Last Updated by"
-msgstr ""
+msgstr "Última actualización por"
 
 #. module: website_blog_scheduled_publication
 #: model:ir.model.fields,field_description:website_blog_scheduled_publication.field_blog_post_schedule_date__write_date
+#, fuzzy
 msgid "Last Updated on"
-msgstr ""
+msgstr "Última actualización o"
 
 #. module: website_blog_scheduled_publication
 #: model_terms:ir.actions.act_window,help:website_blog_scheduled_publication.action_blog_post_calendar_scheduled
+#, fuzzy
 msgid "No scheduled posts found"
-msgstr ""
+msgstr "Non se atoparon entradas programadas"
 
 #. module: website_blog_scheduled_publication
 #: model_terms:ir.ui.view,arch_db:website_blog_scheduled_publication.view_blog_post_search_scheduled
+#, fuzzy
 msgid "Not Published"
-msgstr ""
+msgstr "Non publicado"
 
 #. module: website_blog_scheduled_publication
 #: model_terms:ir.ui.view,arch_db:website_blog_scheduled_publication.view_blog_post_search_scheduled
+#, fuzzy
 msgid "Publication Date"
-msgstr ""
+msgstr "Data de publicación"
 
 #. module: website_blog_scheduled_publication
 #: model:ir.actions.server,name:website_blog_scheduled_publication.ir_cron_publish_scheduled_blog_posts_ir_actions_server
+#, fuzzy
 msgid "Publish Scheduled Blog Posts"
-msgstr ""
+msgstr "Publicar as entradas de blog programadas"
 
 #. module: website_blog_scheduled_publication
 #: model:ir.model.fields,field_description:website_blog_scheduled_publication.field_blog_post_schedule_date__schedule_date
 #: model_terms:ir.ui.view,arch_db:website_blog_scheduled_publication.blog_post_schedule_date_view_form
+#, fuzzy
 msgid "Publish on"
-msgstr ""
+msgstr "Publicar o"
 
 #. module: website_blog_scheduled_publication
 #: model_terms:ir.ui.view,arch_db:website_blog_scheduled_publication.view_blog_post_search_scheduled
+#, fuzzy
 msgid "Published"
-msgstr ""
+msgstr "Publicado"
 
 #. module: website_blog_scheduled_publication
 #: model:ir.model.fields,field_description:website_blog_scheduled_publication.field_blog_post__is_scheduled
 #: model_terms:ir.ui.view,arch_db:website_blog_scheduled_publication.blog_post_schedule_date_view_form
+#, fuzzy
 msgid "Schedule"
-msgstr ""
+msgstr "Programar"
 
 #. module: website_blog_scheduled_publication
 #: model_terms:ir.ui.view,arch_db:website_blog_scheduled_publication.blog_post_schedule_date_view_form
+#, fuzzy
 msgid "Schedule Publication"
-msgstr ""
+msgstr "Programar a publicación"
 
 #. module: website_blog_scheduled_publication
 #: model:ir.model,name:website_blog_scheduled_publication.model_blog_post_schedule_date
+#, fuzzy
 msgid "Schedule a blog post publication"
-msgstr ""
+msgstr "Programar a publicación dunha entrada do blog"
 
 #. module: website_blog_scheduled_publication
 #: model_terms:ir.actions.act_window,help:website_blog_scheduled_publication.action_blog_post_calendar_scheduled
+#, fuzzy
 msgid "Schedule blog posts to see them in the calendar view."
-msgstr ""
+msgstr "Programe entradas do blog para velas na vista de calendario."
 
 #. module: website_blog_scheduled_publication
 #: model_terms:ir.ui.view,arch_db:website_blog_scheduled_publication.view_blog_post_search_scheduled
+#, fuzzy
 msgid "Scheduled"
-msgstr ""
+msgstr "Planificado"
 
 #. module: website_blog_scheduled_publication
 #: model:ir.actions.act_window,name:website_blog_scheduled_publication.action_blog_post_calendar_scheduled
 #: model_terms:ir.ui.view,arch_db:website_blog_scheduled_publication.view_blog_post_calendar_scheduled
+#, fuzzy
 msgid "Scheduled Blog Posts"
-msgstr ""
+msgstr "Entradas de blog programadas"
 
 #. module: website_blog_scheduled_publication
 #: model:ir.model.fields,field_description:website_blog_scheduled_publication.field_blog_post__scheduled_publication_date
 #: model_terms:ir.ui.view,arch_db:website_blog_scheduled_publication.view_blog_post_search_scheduled
+#, fuzzy
 msgid "Scheduled Publication Date"
-msgstr ""
+msgstr "Data de publicación programada"
 
 #. module: website_blog_scheduled_publication
 #: model_terms:ir.ui.view,arch_db:website_blog_scheduled_publication.view_blog_post_form_scheduled
+#, fuzzy
 msgid ""
 "This will publish the blog post immediately. Do you still want to proceed ?"
-msgstr ""
+msgstr "Isto publicará a entrada do blog de inmediato. Desexa continuar?"
 
 #. module: website_blog_scheduled_publication
 #: model:ir.actions.act_window,name:website_blog_scheduled_publication.blog_post_schedule_date_action
+#, fuzzy
 msgid "When do you want to publish this blog post?"
-msgstr ""
+msgstr "Cando quere publicar esta entrada do blog?"
