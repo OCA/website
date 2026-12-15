@@ -6,47 +6,59 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-16 00:46+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: website_product_document_download_counter
 #. odoo-python
 #: code:addons/website_product_document_download_counter/models/product_document.py:0
+#, fuzzy
 msgid "Can't download a document not shown on product page"
 msgstr ""
+"Non se pode descargar un documento que non se mostra na páxina do produto"
 
 #. module: website_product_document_download_counter
 #. odoo-python
 #: code:addons/website_product_document_download_counter/models/product_document.py:0
+#, fuzzy
 msgid "Can't download an inactive document"
-msgstr ""
+msgstr "Non se pode descargar un documento inactivo"
 
 #. module: website_product_document_download_counter
 #: model:ir.model.fields,field_description:website_product_document_download_counter.field_product_document__download_count
+#, fuzzy
 msgid "Download Count"
-msgstr ""
+msgstr "Reconto de descargas"
 
 #. module: website_product_document_download_counter
 #: model:ir.model.fields,field_description:website_product_document_download_counter.field_product_document__download_count_enabled
+#, fuzzy
 msgid "Download Count Enabled"
-msgstr ""
+msgstr "Reconto de descargas activado"
 
 #. module: website_product_document_download_counter
 #: model:ir.model.fields,help:website_product_document_download_counter.field_product_document__download_count_enabled
+#, fuzzy
 msgid "Enable download counting for this document when published on website"
 msgstr ""
+"Activar o reconto de descargas para este documento cando se publique no "
+"sitio web"
 
 #. module: website_product_document_download_counter
 #: model:ir.model.fields,help:website_product_document_download_counter.field_product_document__download_count
+#, fuzzy
 msgid "Number of times this document has been downloaded"
-msgstr ""
+msgstr "Número de veces que se descargou este documento"
 
 #. module: website_product_document_download_counter
 #: model:ir.model,name:website_product_document_download_counter.model_product_document
+#, fuzzy
 msgid "Product Document"
-msgstr ""
+msgstr "Documento do produto"
