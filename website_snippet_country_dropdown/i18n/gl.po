@@ -6,58 +6,69 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-16 00:46+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: website_snippet_country_dropdown
 #: model_terms:ir.ui.view,arch_db:website_snippet_country_dropdown.country_dropdown_demo_view
+#, fuzzy
 msgid "A readonly country dropdown input"
-msgstr ""
+msgstr "Unha entrada despregable de país de só lectura"
 
 #. module: website_snippet_country_dropdown
 #: model:website.menu,name:website_snippet_country_dropdown.country_dropdown_demo_page_link
+#, fuzzy
 msgid "Country dropdown demo"
-msgstr ""
+msgstr "Demostración do despregable de países"
 
 #. module: website_snippet_country_dropdown
 #: model_terms:ir.ui.view,arch_db:website_snippet_country_dropdown.country_dropdown_demo_view
+#, fuzzy
 msgid "Other label"
-msgstr ""
+msgstr "Outra etiqueta"
 
 #. module: website_snippet_country_dropdown
 #: model_terms:ir.ui.view,arch_db:website_snippet_country_dropdown.country_dropdown_demo_view
+#, fuzzy
 msgid "Submit (you will see the GET parameters in the URL)"
-msgstr ""
+msgstr "Enviar (verá os parámetros GET na URL)"
 
 #. module: website_snippet_country_dropdown
 #: model_terms:ir.ui.view,arch_db:website_snippet_country_dropdown.country_dropdown_demo_view
+#, fuzzy
 msgid "Test here the country dropdown snippet behavior"
-msgstr ""
+msgstr "Probe aquí o comportamento do fragmento despregable de países"
 
 #. module: website_snippet_country_dropdown
 #: model_terms:ir.ui.view,arch_db:website_snippet_country_dropdown.country_dropdown_demo_view
+#, fuzzy
 msgid "This is a form"
-msgstr ""
+msgstr "Isto é un formulario"
 
 #. module: website_snippet_country_dropdown
 #. odoo-javascript
 #: code:addons/website_snippet_country_dropdown/static/src/xml/country_dropdown.xml:0
+#, fuzzy
 msgid ""
 "Write the \"name\" attribute for the input what will be sent with the form."
-msgstr ""
+msgstr "Escriba o atributo \"name\" para o campo que se enviará co formulario."
 
 #. module: website_snippet_country_dropdown
 #. odoo-javascript
 #: code:addons/website_snippet_country_dropdown/static/src/xml/country_dropdown.xml:0
+#, fuzzy
 msgid "You can modify the label directly with the website editor."
-msgstr ""
+msgstr "Pode modificar a etiqueta directamente desde o editor web."
 
 #. module: website_snippet_country_dropdown
 #: model_terms:ir.ui.view,arch_db:website_snippet_country_dropdown.dropdown_element_form
+#, fuzzy
 msgid "Your Label"
-msgstr ""
+msgstr "A súa etiqueta"
