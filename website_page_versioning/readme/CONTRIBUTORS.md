@@ -1,0 +1,2 @@
+- [Domatix](https://domatix.com):
+  - German <german@domatix.com>

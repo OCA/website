@@ -1,0 +1,250 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<odoo>
+    <record id="website_page_version_view_list" model="ir.ui.view">
+        <field name="name">website.page.version.list</field>
+        <field name="model">website.page.version</field>
+        <field name="arch" type="xml">
+            <list
+                decoration-info="state == 'draft'"
+                decoration-warning="state == 'scheduled'"
+                decoration-success="state == 'published'"
+                decoration-muted="state == 'archived'"
+                default_group_by="page_id"
+            >
+                <field name="name" />
+                <field name="page_id" />
+                <field name="website_id" />
+                <field
+                    name="state"
+                    widget="badge"
+                    decoration-info="state == 'draft'"
+                    decoration-warning="state == 'scheduled'"
+                    decoration-success="state == 'published'"
+                    decoration-muted="state == 'archived'"
+                />
+                <field name="author_id" />
+                <field name="capture_date" />
+                <field name="is_backup" optional="hide" widget="boolean_toggle" />
+                <field name="snapshot_hash" optional="hide" />
+            </list>
+        </field>
+    </record>
+
+    <record id="website_page_version_view_form" model="ir.ui.view">
+        <field name="name">website.page.version.form</field>
+        <field name="model">website.page.version</field>
+        <field name="arch" type="xml">
+            <form>
+                <header>
+                    <button
+                        name="action_capture_snapshot"
+                        type="object"
+                        string="Capture Snapshot"
+                        class="btn-secondary"
+                        groups="website.group_website_designer"
+                        confirm="This replaces the draft content with the current content. Continue?"
+                        invisible="state in ('published', 'archived') or not id"
+                    />
+                    <button
+                        name="action_edit_draft"
+                        type="object"
+                        string="Edit in builder"
+                        class="btn-secondary"
+                        groups="website.group_website_designer"
+                        invisible="state in ('scheduled', 'published', 'archived') or not id"
+                    />
+                    <button
+                        name="action_compare"
+                        type="object"
+                        string="Compare with published"
+                        class="btn-secondary"
+                        invisible="not id"
+                    />
+                    <button
+                        name="action_activate"
+                        type="object"
+                        string="Activate"
+                        class="btn-primary"
+                        groups="website.group_website_designer"
+                        invisible="state in ('published', 'archived')"
+                    />
+                    <button
+                        name="action_archive"
+                        type="object"
+                        string="Archive"
+                        groups="website.group_website_designer"
+                        invisible="state in ('published', 'archived')"
+                    />
+                    <button
+                        name="action_set_draft"
+                        type="object"
+                        string="Set as draft"
+                        groups="website.group_website_designer"
+                        invisible="state != 'archived'"
+                    />
+                    <field
+                        name="state"
+                        widget="statusbar"
+                        options="{'clickable': false}"
+                        statusbar_visible="draft,scheduled,published,archived"
+                    />
+                </header>
+                <sheet>
+                    <div class="oe_title">
+                        <h1>
+                            <field
+                                name="name"
+                                placeholder="e.g. Homepage Christmas 2025"
+                            />
+                        </h1>
+                    </div>
+                    <group>
+                        <group>
+                            <field name="page_id" />
+                            <field
+                                name="source_version_id"
+                                domain="[('page_id', '=', page_id)]"
+                                invisible="id"
+                            />
+                            <field name="website_id" />
+                            <field
+                                name="published_override_url"
+                                placeholder="/published-page"
+                                help="Optional live URL to compare this version against."
+                            />
+                        </group>
+                        <group>
+                            <field name="author_id" />
+                            <field name="capture_date" />
+                        </group>
+                    </group>
+                    <notebook>
+                        <page
+                            string="Technical"
+                            name="technical"
+                            groups="base.group_no_one"
+                        >
+                            <group>
+                                <field name="view_id" />
+                                <field name="snapshot_hash" />
+                                <field name="is_backup" widget="boolean_toggle" />
+                            </group>
+                            <div name="page_snapshots">
+                                <separator
+                                    string="oe_structure Snapshots"
+                                    name="oe_structure_snapshots"
+                                />
+                                <field name="structure_snapshot_ids">
+                                    <list>
+                                        <field name="view_key" />
+                                    </list>
+                                </field>
+                                <separator string="Snapshot" name="snapshot_raw" />
+                                <field name="arch_db_snapshot" />
+                            </div>
+                        </page>
+                        <page string="Notes" name="notes">
+                            <field
+                                name="note"
+                                placeholder="What changes in this version?"
+                            />
+                        </page>
+                    </notebook>
+                </sheet>
+                <chatter />
+            </form>
+        </field>
+    </record>
+
+    <record id="website_page_version_view_search" model="ir.ui.view">
+        <field name="name">website.page.version.search</field>
+        <field name="model">website.page.version</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="name" />
+                <field name="page_id" />
+                <field name="website_id" />
+                <filter
+                    name="draft"
+                    string="Draft"
+                    domain="[('state', '=', 'draft')]"
+                />
+                <filter
+                    name="published"
+                    string="Published"
+                    domain="[('state', '=', 'published')]"
+                />
+                <filter
+                    name="archived"
+                    string="Archived"
+                    domain="[('state', '=', 'archived')]"
+                />
+                <filter
+                    name="backups"
+                    string="Automatic backups"
+                    domain="[('is_backup', '=', True)]"
+                />
+                <group>
+                    <filter
+                        name="group_page"
+                        string="Page"
+                        context="{'group_by': 'page_id'}"
+                    />
+                    <filter
+                        name="group_state"
+                        string="State"
+                        context="{'group_by': 'state'}"
+                    />
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="website_page_version_view_kanban" model="ir.ui.view">
+        <field name="name">website.page.version.kanban</field>
+        <field name="model">website.page.version</field>
+        <field name="arch" type="xml">
+            <kanban>
+                <templates>
+                    <t t-name="card">
+                        <field name="name" class="fw-bolder" />
+                        <div class="d-flex align-items-center gap-2 mt-1">
+                            <field
+                                name="state"
+                                widget="badge"
+                                decoration-info="state == 'draft'"
+                                decoration-warning="state == 'scheduled'"
+                                decoration-success="state == 'published'"
+                                decoration-muted="state == 'archived'"
+                            />
+                            <span class="text-muted small">
+                                <field name="capture_date" />
+                            </span>
+                        </div>
+                        <div class="text-muted small">
+                            <i class="fa fa-file-text-o me-1" role="img" title="Page" />
+                            <field name="page_id" />
+                        </div>
+                    </t>
+                </templates>
+            </kanban>
+        </field>
+    </record>
+
+    <record id="action_website_page_version" model="ir.actions.act_window">
+        <field name="name">Page Versions</field>
+        <field name="res_model">website.page.version</field>
+        <field name="view_mode">list,kanban,form</field>
+        <field name="search_view_id" ref="website_page_version_view_search" />
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">
+                Capture a version of a page to freeze its content.
+            </p>
+            <p>
+                Versions are frozen snapshots (all languages plus embedded
+                oe_structure blocks) that can be activated or scheduled
+                without changing the page URL.
+            </p>
+        </field>
+    </record>
+</odoo>

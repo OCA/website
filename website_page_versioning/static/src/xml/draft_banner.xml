@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<templates xml:space="preserve">
+    <t t-name="website_page_versioning.DraftBanner">
+        <div
+            class="o_website_page_versioning_draft_banner d-flex flex-wrap align-items-center gap-2"
+        >
+            <div class="o_website_page_versioning_banner_info">
+                <i
+                    class="fa fa-code-fork o_website_page_versioning_banner_icon"
+                    role="img"
+                    aria-label="Versioning"
+                />
+                <select
+                    class="o_website_page_versioning_version_select form-select form-select-sm"
+                    aria-label="Version"
+                    t-on-change="onVersionChange"
+                >
+                    <option
+                        t-foreach="state.versions"
+                        t-as="version"
+                        t-key="version.id"
+                        t-att-value="version.id"
+                        t-att-disabled="version.state === 'archived'"
+                        t-att-selected="version.id === props.versionId"
+                        t-out="version.name"
+                    />
+                </select>
+                <span
+                    class="o_website_page_versioning_badge"
+                    t-att-class="{ 'd-none': !state.info.state }"
+                    t-att-data-state="state.info.state"
+                    t-out="stateName"
+                />
+            </div>
+            <div class="o_website_page_versioning_banner_controls">
+                <div class="o_website_page_versioning_banner_actions">
+                    <a
+                        href="#"
+                        class="o_website_page_versioning_view_published_link"
+                        t-on-click.prevent="onOpenPublished"
+                    ><i class="fa fa-eye me-1" role="img" />View published</a>
+                    <a
+                        t-if="viewAllHref"
+                        class="o_website_page_versioning_view_all_link"
+                        target="_blank"
+                        t-att-href="viewAllHref"
+                    ><i class="fa fa-list me-1" role="img" />View all</a>
+                    <a
+                        class="o_website_page_versioning_compare_link btn btn-sm btn-outline-primary"
+                        t-att-href="compareHref"
+                    >Compare with published</a>
+                    <button
+                        class="o_website_page_versioning_publish_btn btn btn-sm btn-success"
+                        t-att-class="{ 'd-none': isPublished or state.info.state === 'archived' }"
+                        type="button"
+                        t-on-click="onPublish"
+                    >Publish version</button>
+                </div>
+            </div>
+        </div>
+    </t>
+</templates>

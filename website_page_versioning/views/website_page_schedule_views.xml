@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<odoo>
+    <record id="website_page_schedule_view_list" model="ir.ui.view">
+        <field name="name">website.page.schedule.list</field>
+        <field name="model">website.page.schedule</field>
+        <field name="arch" type="xml">
+            <list
+                decoration-info="state == 'scheduled'"
+                decoration-warning="state == 'active'"
+                decoration-success="state == 'done'"
+                decoration-muted="state == 'cancelled'"
+            >
+                <field name="name" />
+                <field name="page_id" />
+                <field name="version_id" />
+                <field name="website_id" />
+                <field name="date_start" />
+                <field name="date_end" />
+                <field name="priority" optional="hide" />
+                <field
+                    name="state"
+                    widget="badge"
+                    decoration-info="state == 'scheduled'"
+                    decoration-warning="state == 'active'"
+                    decoration-success="state == 'done'"
+                    decoration-muted="state == 'cancelled'"
+                />
+            </list>
+        </field>
+    </record>
+
+    <record id="website_page_schedule_view_form" model="ir.ui.view">
+        <field name="name">website.page.schedule.form</field>
+        <field name="model">website.page.schedule</field>
+        <field name="arch" type="xml">
+            <form>
+                <header>
+                    <button
+                        name="action_schedule"
+                        type="object"
+                        string="Schedule"
+                        class="btn-primary"
+                        groups="website.group_website_designer"
+                        invisible="state != 'draft'"
+                    />
+                    <button
+                        name="action_cancel"
+                        type="object"
+                        string="Cancel"
+                        groups="website.group_website_designer"
+                        invisible="state in ('done', 'cancelled')"
+                    />
+                    <field
+                        name="state"
+                        widget="statusbar"
+                        options="{'clickable': false}"
+                        statusbar_visible="draft,scheduled,active,done"
+                    />
+                </header>
+                <sheet>
+                    <div class="oe_title">
+                        <h1>
+                            <field name="name" placeholder="e.g. Christmas campaign" />
+                        </h1>
+                    </div>
+                    <group>
+                        <group>
+                            <field name="page_id" readonly="state != 'draft'" />
+                            <field
+                                name="version_id"
+                                readonly="state != 'draft'"
+                                domain="[('page_id', '=', page_id), ('state', 'not in', ('published', 'archived'))]"
+                            />
+                            <field name="website_id" />
+                        </group>
+                        <group>
+                            <field
+                                name="date_start"
+                                readonly="state in ('active', 'done', 'cancelled')"
+                            />
+                            <field
+                                name="date_end"
+                                readonly="state in ('done', 'cancelled')"
+                            />
+                            <field
+                                name="end_behavior"
+                                invisible="not date_end"
+                                readonly="state in ('done', 'cancelled')"
+                            />
+                            <field
+                                name="priority"
+                                readonly="state in ('done', 'cancelled')"
+                            />
+                            <field
+                                name="previous_version_id"
+                                invisible="not previous_version_id"
+                            />
+                        </group>
+                    </group>
+                    <notebook>
+                        <page string="Execution Log">
+                            <field name="log_ids">
+                                <list>
+                                    <field name="date" />
+                                    <field name="action" />
+                                    <field name="message" />
+                                </list>
+                            </field>
+                        </page>
+                    </notebook>
+                </sheet>
+                <chatter />
+            </form>
+        </field>
+    </record>
+
+    <record id="website_page_schedule_view_search" model="ir.ui.view">
+        <field name="name">website.page.schedule.search</field>
+        <field name="model">website.page.schedule</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="name" />
+                <field name="page_id" />
+                <field name="website_id" />
+                <filter
+                    name="scheduled"
+                    string="Scheduled"
+                    domain="[('state', '=', 'scheduled')]"
+                />
+                <filter
+                    name="active"
+                    string="Active"
+                    domain="[('state', '=', 'active')]"
+                />
+                <filter name="done" string="Done" domain="[('state', '=', 'done')]" />
+                <group>
+                    <filter
+                        name="group_page"
+                        string="Page"
+                        context="{'group_by': 'page_id'}"
+                    />
+                    <filter
+                        name="group_state"
+                        string="State"
+                        context="{'group_by': 'state'}"
+                    />
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="action_website_page_schedule" model="ir.actions.act_window">
+        <field name="name">Campaigns</field>
+        <field name="res_model">website.page.schedule</field>
+        <field name="view_mode">list,form</field>
+        <field name="search_view_id" ref="website_page_schedule_view_search" />
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">
+                Schedule a version to be activated during a date range.
+            </p>
+            <p>
+                When the campaign ends, the previous version is restored
+                automatically. Leave the end date empty to keep the version
+                active until the campaign is cancelled.
+            </p>
+        </field>
+    </record>
+</odoo>

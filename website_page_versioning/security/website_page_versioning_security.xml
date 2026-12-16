@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!-- No new groups: editors reuse website.group_website_designer. Record
+     rules scope versions and campaigns to the user companies. -->
+<odoo>
+    <record id="website_page_version_rule_website" model="ir.rule">
+        <field name="name">Website Page Version: company</field>
+        <field name="model_id" ref="model_website_page_version" />
+        <field
+            name="domain_force"
+        >['|', ('company_id', '=', False), ('company_id', 'in', user.company_ids.ids)]</field>
+        <field name="groups" eval="[(4, ref('base.group_user'))]" />
+    </record>
+
+    <!-- oe_structure snapshots are readable by every internal user through the
+         CSV ACL; scope them to the same company as their version. -->
+    <record id="website_page_version_structure_rule_website" model="ir.rule">
+        <field name="name">Website Page Version Structure: company</field>
+        <field name="model_id" ref="model_website_page_version_structure" />
+        <field
+            name="domain_force"
+        >['|', ('version_id.company_id', '=', False), ('version_id.company_id', 'in', user.company_ids.ids)]</field>
+        <field name="groups" eval="[(4, ref('base.group_user'))]" />
+    </record>
+
+    <record id="website_page_schedule_rule_website" model="ir.rule">
+        <field name="name">Website Page Schedule: website</field>
+        <field name="model_id" ref="model_website_page_schedule" />
+        <field
+            name="domain_force"
+        >['|', ('website_id', '=', False), ('website_id.company_id', 'in', user.company_ids.ids)]</field>
+        <field name="groups" eval="[(4, ref('base.group_user'))]" />
+    </record>
+
+    <record id="website_page_schedule_log_rule_company" model="ir.rule">
+        <field name="name">Website Page Schedule Log: company</field>
+        <field name="model_id" ref="model_website_page_schedule_log" />
+        <field
+            name="domain_force"
+        >['|', ('schedule_id.website_id', '=', False), ('schedule_id.website_id.company_id', 'in', user.company_ids.ids)]</field>
+        <field name="groups" eval="[(4, ref('base.group_user'))]" />
+    </record>
+</odoo>

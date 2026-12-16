@@ -1,0 +1,171 @@
+// website_page_versioning: visuals for the website builder plugin
+// (floating "Save as version" button and draft editing banner).
+
+.o_website_page_versioning_save_as_version {
+    position: fixed !important;
+    bottom: 24px !important;
+    right: 24px !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 0.5rem;
+    z-index: 1070 !important;
+    padding: 0.65rem 1.35rem !important;
+    border: none !important;
+    border-radius: 999px !important;
+    font-size: 0.875rem !important;
+    font-weight: 600 !important;
+    color: #fff !important;
+    background: linear-gradient(135deg, #8a6d8f 0%, #714b67 100%) !important;
+    box-shadow: 0 6px 18px rgba(78, 44, 74, 0.35) !important;
+    transition:
+        transform 0.15s ease,
+        box-shadow 0.15s ease;
+
+    &:hover,
+    &:focus {
+        color: #fff !important;
+        transform: translateY(-2px);
+        box-shadow: 0 9px 24px rgba(78, 44, 74, 0.45) !important;
+    }
+
+    &:active {
+        transform: translateY(0);
+    }
+}
+
+.o_website_page_versioning_draft_banner {
+    position: fixed !important;
+    top: 60px !important;
+    left: 50% !important;
+    transform: translateX(-50%) !important;
+    z-index: 1070 !important;
+    width: max-content;
+    max-width: 1240px;
+    padding: 0.75rem 1rem !important;
+
+    @media (max-width: 1280px) {
+        max-width: 96vw;
+    }
+
+    border-radius: 14px !important;
+    border: 1px solid rgba(0, 0, 0, 0.08) !important;
+    background: rgba(255, 255, 255, 0.96) !important;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 8px 26px rgba(0, 0, 0, 0.15) !important;
+    font-size: 0.875rem;
+
+    .o_website_page_versioning_banner_info {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+        min-width: 0;
+    }
+
+    .o_website_page_versioning_banner_icon {
+        color: #714b67;
+        font-size: 1rem;
+    }
+
+    .o_website_page_versioning_badge {
+        display: inline-flex;
+        align-items: center;
+        padding: 0.15rem 0.55rem;
+        border-radius: 999px;
+        font-size: 0.7rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.04em;
+        background: #e9ecef;
+        color: #495057;
+        white-space: nowrap;
+
+        &[data-state="draft"] {
+            background: #fff3cd;
+            color: #8a6d00;
+        }
+
+        &[data-state="scheduled"] {
+            background: #cfe2ff;
+            color: #084298;
+        }
+
+        &[data-state="published"] {
+            background: #d1e7dd;
+            color: #0f5132;
+        }
+
+        &[data-state="archived"] {
+            background: #e9ecef;
+            color: #495057;
+        }
+    }
+
+    .o_website_page_versioning_banner_controls {
+        margin-left: auto;
+        display: flex;
+        align-items: center;
+        gap: 0.75rem;
+        flex-wrap: wrap;
+        justify-content: flex-end;
+    }
+
+    .o_website_page_versioning_banner_actions {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+        flex-wrap: wrap;
+        justify-content: flex-end;
+    }
+
+    .o_website_page_versioning_version_select {
+        width: auto;
+        min-width: 180px;
+        max-width: 320px;
+        field-sizing: content;
+        height: 34px;
+        font-size: 0.85rem;
+        font-weight: 600;
+        border-radius: 8px;
+    }
+
+    .o_website_page_versioning_compare_link,
+    .o_website_page_versioning_publish_btn {
+        display: inline-flex;
+        align-items: center;
+        height: 34px;
+    }
+
+    .o_website_page_versioning_view_published_link,
+    .o_website_page_versioning_view_all_link {
+        font-size: 0.8rem;
+        font-weight: 600;
+        color: #714b67;
+        text-decoration: none;
+        white-space: nowrap;
+
+        &:hover {
+            text-decoration: underline;
+        }
+    }
+
+    @media (max-width: 1100px) {
+        .o_website_page_versioning_banner_controls {
+            width: 100%;
+            margin-left: 0;
+            justify-content: space-between;
+        }
+    }
+
+    .o_website_page_versioning_publish_btn {
+        white-space: nowrap;
+    }
+
+    .o_website_page_versioning_compare_link {
+        white-space: nowrap;
+    }
+}
+
+body.o_builder_open .o_website_page_versioning_draft_banner {
+    left: calc(50% - 144px) !important;
+    max-width: calc(100vw - 320px);
+}

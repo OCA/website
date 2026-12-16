@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!--
+    Backend menus, under Website > Site > Content (verified menu ids of
+    addons/website/views/website_views.xml in 19.0: menu_website_configuration
+    > menu_site > menu_content, sibling of "Pages").
+-->
+<odoo>
+    <menuitem
+        id="menu_website_page_versioning"
+        name="Versioning"
+        parent="website.menu_content"
+        sequence="20"
+    />
+
+    <menuitem
+        id="menu_website_page_version_create_wizard"
+        name="Create Version"
+        parent="menu_website_page_versioning"
+        action="action_website_page_version_create_wizard"
+        sequence="5"
+    />
+
+    <menuitem
+        id="menu_website_page_version"
+        name="Page Versions"
+        parent="menu_website_page_versioning"
+        action="action_website_page_version"
+        sequence="10"
+    />
+
+    <menuitem
+        id="menu_website_page_schedule"
+        name="Campaigns"
+        parent="menu_website_page_versioning"
+        action="action_website_page_schedule"
+        sequence="20"
+    />
+</odoo>

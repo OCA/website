@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<odoo>
+    <template id="compare_view" name="Compare version with published page">
+        <t t-call="website.layout">
+            <t t-set="body_classname" t-value="'o_wpv_compare_body'" />
+            <div class="o_wpv_compare_page container-fluid">
+                <div class="o_wpv_toolbar">
+                    <a
+                        t-if="version.state != 'archived'"
+                        class="btn btn-sm btn-light border me-2"
+                        t-att-href="edit_url"
+                        role="button"
+                    >
+                        <i class="fa fa-arrow-left me-1" role="img" />Back to editing
+                    </a>
+                    <h4 class="m-0">
+                        <i class="fa fa-code-fork me-1" role="img" />
+                        Compare: <span t-out="version_name" />
+                    </h4>
+                    <label class="o_wpv_checkbox_label">
+                        <input
+                        id="wpv_sync"
+                        class="form-check-input me-1"
+                        type="checkbox"
+                        checked="checked"
+                    />
+                        Sync scroll
+                    </label>
+                    <label class="o_wpv_checkbox_label">
+                        <input
+                        id="wpv_highlight"
+                        class="form-check-input me-1"
+                        type="checkbox"
+                        checked="checked"
+                    />
+                        Highlight differences
+                    </label>
+                    <a
+                        t-att-href="draft_url"
+                        target="_blank"
+                        class="btn btn-sm btn-outline-primary"
+                    >Open draft</a>
+                    <a
+                        t-att-href="published_url"
+                        target="_blank"
+                        class="btn btn-sm btn-outline-success"
+                    >Open published</a>
+                    <t t-if="is_dev">
+                        <button
+                            id="wpv_toggle_diff"
+                            class="btn btn-sm btn-outline-dark"
+                            type="button"
+                        >
+                            <i class="fa fa-code me-1" role="img" />Technical diff
+                        </button>
+                    </t>
+                </div>
+
+                <pre id="wpv_diff" class="o_wpv_diff_box" style="display:none">
+                    <t t-out="technical_diff" />
+                </pre>
+
+                <div class="o_wpv_frames">
+                    <div class="o_wpv_frame_wrap">
+                        <div class="o_wpv_frame_label o_wpv_frame_label-draft">
+                            <i
+                                class="fa fa-code-fork me-1"
+                                role="img"
+                                title="Version"
+                            />
+                            <t t-out="version_name" />
+                        </div>
+                        <iframe id="wpv_draft_frame" t-att-src="draft_url" />
+                    </div>
+                    <div class="o_wpv_frame_wrap">
+                        <div class="o_wpv_frame_label o_wpv_frame_label-published">
+                            <i class="fa fa-globe me-1" role="img" />Published
+                        </div>
+                        <iframe id="wpv_published_frame" t-att-src="published_url" />
+                    </div>
+                </div>
+            </div>
+        </t>
+    </template>
+</odoo>
