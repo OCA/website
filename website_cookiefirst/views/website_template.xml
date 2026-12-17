@@ -16,7 +16,12 @@
             <attribute name="type">text/plain</attribute>
             <attribute name="data-cookiefirst-category">performance</attribute>
         </xpath>
-        <xpath expr="//div[@id='wrapwrap']" position="after">
+        <!-- Load the banner right after the Google tag defaults, so its
+             consent defaults and the stored choice apply before other tags -->
+        <xpath
+            expr="//t[@t-if='website.google_analytics_key and not editable']"
+            position="after"
+        >
             <t t-if="website.cookiefirst_identifier and website.domain">
                 <script
                     t-attf-src="https://consent.cookiefirst.com/sites/{{ (website.domain or '').replace('http://', '').replace('https://', '').replace('www.', '') }}-{{ website.cookiefirst_identifier }}/consent.js"
