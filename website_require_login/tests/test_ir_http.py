@@ -1,4 +1,9 @@
+import json
+from unittest.mock import patch
+
 from odoo.tests import HttpCase
+
+from odoo.addons.bus.controllers.main import BusController
 
 
 class TestIrHttp(HttpCase):
@@ -36,3 +41,22 @@ class TestIrHttp(HttpCase):
             200,
             "Expected the response status code to be 200 which means no redirection",
         )
+
+    def test_dispatch_closed_cursor_skips_redirect(self):
+        path = "/longpolling/poll"
+        routing = BusController().poll.routing
+        self.env["website.auth.url"].create(
+            {"website_id": self.website.id, "path": path}
+        )
+        self.assertFalse(routing.get("website"))
+
+        with patch(
+            "odoo.sql_db.Cursor.closed",
+            new_callable=lambda: property(lambda self: True),
+        ):
+            response = self.url_open(
+                path,
+                headers={"Content-Type": "application/json"},
+                data=json.dumps({"params": {"channels": [], "last": 0}}),
+            )
+        self.assertNotEqual(response.status_code, 500)

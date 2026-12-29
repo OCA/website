@@ -11,7 +11,11 @@ class IrHttp(models.AbstractModel):
 
     @classmethod
     def _dispatch(cls):
-        res = super(IrHttp, cls)._dispatch()
+        res = super()._dispatch()
+
+        cr = getattr(request, "_cr", None)
+        if not cr or cr.closed:
+            return res
 
         # if not website request - skip
 
